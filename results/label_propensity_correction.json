@@ -1,0 +1,9 @@
+{
+  "label_availability_definition": "approved (operational label acquisition)",
+  "benchmark_observable_rate": 0.9440404679102118,
+  "min_pi_L_test": 0.02133523961718169,
+  "pi_L_at_top_budget": 0.3441027925166625,
+  "approval_rate_funded": 0.2816011235955056,
+  "approval_rate_rule_hit": 0.044989775051124746,
+  "note": "pi_L is P(approved | score), the operational label-availability propensity. `observable` is only a benchmark outcome field. Corrected values use SNIPS with 1/pi_L."
+}

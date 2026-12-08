@@ -1,0 +1,8 @@
+{
+  "p_R": 0.2147239263803681,
+  "beta_star_definition": "min beta such that added-slot precision <= displaced-slot precision",
+  "beta_star_crossing": 0.005,
+  "beta_profile_argmax": 0.07,
+  "exact_grid_optimum": 0.05,
+  "note": "beta* is a precision-profile boundary and does not depend on cFN/cFP."
+}

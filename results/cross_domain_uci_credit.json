@@ -1,0 +1,79 @@
+{
+  "dataset": "UCI credit-card clients, 30,000 rows, public GitHub mirror",
+  "url": "https://github.com/sreeraj-10/Credit-Card-Default-Prediction/blob/main/default%20of%20credit%20card%20clients.csv",
+  "approval": "Bernoulli propensity from delinquency and credit limit",
+  "rule": "PAY_0 >= 2",
+  "n_test": 6000,
+  "n_pos_test": 1322,
+  "p_top": 0.6177777777777778,
+  "lambda_star": 0.6187050359712232,
+  "p_R": 0.6973478939157566,
+  "p_m": 0.4,
+  "omega_all_default": 0.3381240544629349,
+  "omega_ci95": [
+    0.3126224986623034,
+    0.36362561026356643
+  ],
+  "cost_results": [
+    {
+      "ratio": 1,
+      "selected_beta": 0.25,
+      "cost_beta0": 0.185,
+      "cost_nested": 0.183,
+      "beta_gain": 0.0020000000000000018,
+      "gain_ci95": [
+        -0.0006666666666666765,
+        0.004500000000000004
+      ],
+      "decline": 0.15
+    },
+    {
+      "ratio": 2,
+      "selected_beta": 0.25,
+      "cost_beta0": 0.3126666666666667,
+      "cost_nested": 0.3096666666666667,
+      "beta_gain": 0.0030000000000000027,
+      "gain_ci95": [
+        -0.0015000000000000013,
+        0.00667499999999999
+      ],
+      "decline": 0.15
+    },
+    {
+      "ratio": 5,
+      "selected_beta": 0.25,
+      "cost_beta0": 0.6956666666666668,
+      "cost_nested": 0.6896666666666668,
+      "beta_gain": 0.006000000000000005,
+      "gain_ci95": [
+        -0.0035000000000000586,
+        0.014508333333333508
+      ],
+      "decline": 0.15
+    },
+    {
+      "ratio": 10,
+      "selected_beta": 0.25,
+      "cost_beta0": 1.334,
+      "cost_nested": 1.3230000000000002,
+      "beta_gain": 0.010999999999999899,
+      "gain_ci95": [
+        -0.005020833333333218,
+        0.027550000000000085
+      ],
+      "decline": 0.15
+    },
+    {
+      "ratio": 100,
+      "selected_beta": 0.25,
+      "cost_beta0": 12.824000000000002,
+      "cost_nested": 12.723,
+      "beta_gain": 0.10100000000000087,
+      "gain_ci95": [
+        -0.08236666666666781,
+        0.267504166666665
+      ],
+      "decline": 0.15
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "z": 2.8016212335729143,
+  "p_B": 0.1157894736842105,
+  "lambda_feas": 7.636363636363637,
+  "N_B": 190,
+  "mapping": [
+    {
+      "cost_ratio": 1,
+      "p_required": 0.5,
+      "g_min": 6.636363636363637,
+      "eps_dec": 0.3089209737376055,
+      "n_B_required": 103,
+      "feasible": true
+    },
+    {
+      "cost_ratio": 2,
+      "p_required": 0.3333333333333333,
+      "g_min": 5.636363636363637,
+      "eps_dec": 0.26195217832489265,
+      "n_B_required": 143,
+      "feasible": true
+    },
+    {
+      "cost_ratio": 3,
+      "p_required": 0.25,
+      "g_min": 4.636363636363637,
+      "eps_dec": 0.21488434545013355,
+      "n_B_required": 212,
+      "feasible": false
+    },
+    {
+      "cost_ratio": 4,
+      "p_required": 0.2,
+      "g_min": 3.6363636363636367,
+      "eps_dec": 0.16763407346395384,
+      "n_B_required": 348,
+      "feasible": false
+    },
+    {
+      "cost_ratio": 5,
+      "p_required": 0.16666666666666666,
+      "g_min": 2.6363636363636367,
+      "eps_dec": 0.11998602305649696,
+      "n_B_required": 679,
+      "feasible": false
+    },
+    {
+      "cost_ratio": 6,
+      "p_required": 0.14285714285714285,
+      "g_min": 1.6363636363636367,
+      "eps_dec": 0.07114542394223362,
+      "n_B_required": 1930,
+      "feasible": false
+    },
+    {
+      "cost_ratio": 7,
+      "p_required": 0.125,
+      "g_min": 0.6363636363636367,
+      "eps_dec": 0.009811189690148117,
+      "n_B_required": 101469,
+      "feasible": false
+    }
+  ],
+  "detectors": [
+    {
+      "detector": "D1 stale",
+      "top_precision": 0.2166018158236056,
+      "lambda_star": 3.6167664670658697,
+      "g_min": 4.019597169297767,
+      "eps_dec": 0.18577237797143212,
+      "n_B_required": 284,
+      "feasible_at_190": false
+    },
+    {
+      "detector": "D2 rule-first",
+      "top_precision": 0.2257834757834758,
+      "lambda_star": 3.4290220820189274,
+      "g_min": 4.207341554344709,
+      "eps_dec": 0.19464302072243034,
+      "n_B_required": 258,
+      "feasible_at_190": false
+    },
+    {
+      "detector": "D3 refreshed",
+      "top_precision": 0.2314211212516297,
+      "lambda_star": 3.32112676056338,
+      "g_min": 4.315236875800257,
+      "eps_dec": 0.19973710998643635,
+      "n_B_required": 245,
+      "feasible_at_190": false
+    },
+    {
+      "detector": "D4 fusion",
+      "top_precision": 0.2329545454545455,
+      "lambda_star": 3.2926829268292668,
+      "g_min": 4.34368070953437,
+      "eps_dec": 0.20107960866463306,
+      "n_B_required": 242,
+      "feasible_at_190": false
+    }
+  ]
+}

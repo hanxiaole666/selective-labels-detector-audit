@@ -1,0 +1,5 @@
+domain,n_B,p_B,eps_star_pct,note,n_for_20pct,shortfall_20pct,n_for_10pct,shortfall_10pct,n_for_5pct,shortfall_5pct,reaches_20pct,reaches_10pct,reaches_5pct
+E2 boundary band,190,0.11578947368421053,22.673095599614623,full-label outcome field,245,1.2894736842105263,977,5.1421052631578945,3907,20.563157894736843,False,False,False
+"E2 boundary band, observable",184,0.11413043478260869,23.184912539020065,benchmark outcome flag,248,1.3478260869565217,990,5.380434782608695,3957,21.505434782608695,False,False,False
+UCI boundary band,241,0.14937759336099585,18.070923207812484,"simulated approval, full labels",197,0.8174273858921162,788,3.2697095435684647,3149,13.066390041493776,True,False,False
+credit-g boundary band,9,0.4444444444444444,67.08203932499369,20 rows at 2% of the test split; band too small to certify,102,11.333333333333334,405,45.0,1620,180.0,False,False,False

@@ -1,0 +1,2 @@
+p_top,p_B,var_top,var_B,optimal_n_B_over_n_top,actual_n_B_over_n_top,shortfall_factor,n_top,n_B,p_top_masked,p_B_masked,optimal_ratio_masked,kappa_masked_over_full,kappa_is_one_iff
+0.2276879831342234,0.1157894736842105,0.175846165470493,0.10238227146814403,1.7175450685835492,0.13352073085031624,12.863508592602054,1423,190,0.135,0.0454545454545454,2.691385714285717,1.5669956867596433,"p_top_masked = p_top and p_B_masked = p_B, i.e. iff within-band label availability is ignorable"

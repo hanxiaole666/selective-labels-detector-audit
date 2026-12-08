@@ -1,0 +1,21 @@
+{
+  "fixed_bound_tp": 30.713339640491974,
+  "fixed_bound_cost_lambda1": 0.019746,
+  "fixed_bound_pct_abstain": 0.1997,
+  "corrected_statement": "The fixed bound is about 20 percent of abstention cost, not 2 percent.",
+  "beta_conditional_bound_at_0_05": {
+    "beta": 0.05,
+    "k_add": 103.85,
+    "p_add_hi": 0.268380036193061,
+    "p_disp_lo": 0.15225125056414054,
+    "bound_tp": 11.781981611037224,
+    "observed_tp": 0.4,
+    "bound_cost_lambda1": 0.0024832925726709296,
+    "bound_pct_abstain": 0.02512149597236082,
+    "bound_over_observed": 29.45495402759306,
+    "observed_cost_lambda1": 8.43081462746338e-05
+  },
+  "n_rule_train": 978,
+  "p_R": 0.2147239263803681,
+  "p_disp": 0.1956315289648623
+}

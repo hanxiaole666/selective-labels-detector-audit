@@ -1,0 +1,60 @@
+{
+  "dataset": "OpenML credit-g (German Credit), 1000 rows",
+  "url": "https://www.openml.org/d/1067",
+  "approval": "Bernoulli propensity from duration and credit amount",
+  "rule": "duration>0.5 and credit_amount>0.2 (standardised)",
+  "n_test": 300,
+  "n_pos_test": 90,
+  "p_top": 0.4444444444444444,
+  "lambda_star": 1.25,
+  "p_R": 0.4722222222222222,
+  "p_m": 0.3333333333333333,
+  "omega_all_fraud": 0.18888888888888888,
+  "omega_ci95": [
+    0.1080206104130314,
+    0.26975716736474636
+  ],
+  "auc": 0.7202645502645504,
+  "cost_results": [
+    {
+      "ratio": 1,
+      "selected_beta": 0.0,
+      "cost_beta0": 0.31666666666666665,
+      "cost_nested": 0.31666666666666665,
+      "beta_gain": 0.0,
+      "decline": 0.15
+    },
+    {
+      "ratio": 2,
+      "selected_beta": 0.0,
+      "cost_beta0": 0.55,
+      "cost_nested": 0.55,
+      "beta_gain": 0.0,
+      "decline": 0.15
+    },
+    {
+      "ratio": 5,
+      "selected_beta": 0.0,
+      "cost_beta0": 1.25,
+      "cost_nested": 1.25,
+      "beta_gain": 0.0,
+      "decline": 0.15
+    },
+    {
+      "ratio": 10,
+      "selected_beta": 0.0,
+      "cost_beta0": 2.416666666666667,
+      "cost_nested": 2.416666666666667,
+      "beta_gain": 0.0,
+      "decline": 0.15
+    },
+    {
+      "ratio": 100,
+      "selected_beta": 0.0,
+      "cost_beta0": 23.416666666666664,
+      "cost_nested": 23.416666666666664,
+      "beta_gain": 0.0,
+      "decline": 0.15
+    }
+  ]
+}

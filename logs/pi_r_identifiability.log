@@ -1,0 +1,96 @@
+{
+  "parameter": "bar_pi_R = P(label observed | rule hit)",
+  "e2_current_piR": 0.044989775051124746,
+  "rows": [
+    {
+      "domain": "E2",
+      "target_piR": 0.1,
+      "achieved_piR": 0.09999999999999999,
+      "ESS": 913.6505113383727,
+      "true_gap": -0.015957446808510634,
+      "estimated_gap": -0.0894798284523716,
+      "sign_match": 1.0
+    },
+    {
+      "domain": "E2",
+      "target_piR": 0.3,
+      "achieved_piR": 0.3,
+      "ESS": 389.0929748153759,
+      "true_gap": -0.015957446808510634,
+      "estimated_gap": -0.0894798284523716,
+      "sign_match": 1.0
+    },
+    {
+      "domain": "E2",
+      "target_piR": 0.5,
+      "achieved_piR": 0.5,
+      "ESS": 168.08179959100204,
+      "true_gap": -0.015957446808510634,
+      "estimated_gap": -0.0894798284523716,
+      "sign_match": 1.0
+    },
+    {
+      "domain": "E2",
+      "target_piR": 0.7,
+      "achieved_piR": 0.7,
+      "ESS": 89.02560547636585,
+      "true_gap": -0.015957446808510634,
+      "estimated_gap": -0.0894798284523716,
+      "sign_match": 1.0
+    },
+    {
+      "domain": "E2",
+      "target_piR": 0.9,
+      "achieved_piR": 0.9000000000000002,
+      "ESS": 54.28941319453615,
+      "true_gap": -0.015957446808510634,
+      "estimated_gap": -0.0894798284523716,
+      "sign_match": 1.0
+    },
+    {
+      "domain": "DGP-C",
+      "target_piR": 0.1,
+      "achieved_piR": 0.10077909730875596,
+      "ESS": 6.0,
+      "true_gap": NaN,
+      "estimated_gap": NaN,
+      "sign_match": 1.0
+    },
+    {
+      "domain": "DGP-C",
+      "target_piR": 0.3,
+      "achieved_piR": 0.30521731385143114,
+      "ESS": 18.0,
+      "true_gap": NaN,
+      "estimated_gap": NaN,
+      "sign_match": 0.6666666666666666
+    },
+    {
+      "domain": "DGP-C",
+      "target_piR": 0.5,
+      "achieved_piR": 0.5084986823451145,
+      "ESS": 18.0,
+      "true_gap": NaN,
+      "estimated_gap": NaN,
+      "sign_match": 0.7222222222222222
+    },
+    {
+      "domain": "DGP-C",
+      "target_piR": 0.7,
+      "achieved_piR": 0.6947826861485688,
+      "ESS": 19.0,
+      "true_gap": NaN,
+      "estimated_gap": NaN,
+      "sign_match": 0.7368421052631579
+    },
+    {
+      "domain": "DGP-C",
+      "target_piR": 0.9,
+      "achieved_piR": 0.8992209026912441,
+      "ESS": 18.0,
+      "true_gap": NaN,
+      "estimated_gap": NaN,
+      "sign_match": 0.7777777777777778
+    }
+  ]
+}

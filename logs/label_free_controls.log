@@ -1,0 +1,31 @@
+{
+  "full_label_calibration": {
+    "sign_agreement": 0.8083333333333333,
+    "lift": 0.0
+  },
+  "accepted_only_calibration": {
+    "sign_agreement": 0.1833333333333333,
+    "lift": -0.625
+  },
+  "same_estimator_control": [
+    {
+      "quantity": "p_add_ips",
+      "comparison": "p_add_obs",
+      "mean_estimate": 0.0632559312048658,
+      "mean_observed": 0.17788595893567544,
+      "mean_difference": -0.11463002773080962,
+      "mae": 0.1516621325848986,
+      "n": 1747
+    },
+    {
+      "quantity": "p_disp_ips",
+      "comparison": "p_disp_obs",
+      "mean_estimate": 0.10263185644561948,
+      "mean_observed": 0.1587512279468296,
+      "mean_difference": -0.05611937150121012,
+      "mae": 0.10550444432772313,
+      "n": 2275
+    }
+  ],
+  "interpretation": "Full-label calibration also fails to beat the baseline, so the failure is not caused only by selective labels. IPS precision estimates differ numerically from observed added-slot precision, confirming an estimator-target mismatch."
+}

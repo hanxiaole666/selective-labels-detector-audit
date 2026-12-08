@@ -1,0 +1,5 @@
+configuration,reference,cap_enforced,beta_selected,cost,delta_vs_previous
+v5 frozen top-B beta=0,frozen calibration top-B,False,False,6.26820529033618,
+cap + calibration threshold,frozen calibration top-B,True,False,6.709057856465381,0.4408525661292009
+nested beta + calibration threshold,frozen calibration top-B,True,True,6.509516282010749,-0.19954157445463228
+test-label abstain oracle,unconstrained cost oracle,False,False,0.8903625250289808,-5.619153756981768

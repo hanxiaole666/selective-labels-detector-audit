@@ -1,0 +1,72 @@
+{
+  "full_width": 4.244388327721661,
+  "jensen_decomposition": [
+    {
+      "estimator": "approved_mask",
+      "raw_width": 14.592592592592618,
+      "jensen_top": 0.11865569272976678,
+      "jensen_B": 5.250000000000013,
+      "jensen_total": 5.36865569272978,
+      "corrected_width": 9.46124828532237,
+      "residual_mask_bias": -0.237311385459531,
+      "raw_rel_error": 2.1343877394559323,
+      "corrected_rel_error": 1.0322105504758803
+    },
+    {
+      "estimator": "full_label",
+      "raw_width": 4.244388327721662,
+      "jensen_top": 0.010469059594574007,
+      "jensen_B": 0.34710743801652916,
+      "jensen_total": 0.35757649761110316,
+      "corrected_width": 3.907749949299707,
+      "residual_mask_bias": -0.020938119189148285,
+      "raw_rel_error": -0.08833480743828225,
+      "corrected_rel_error": -0.1606423976941571
+    },
+    {
+      "estimator": "ips_full_cv_clip10",
+      "raw_width": 20.673237646941537,
+      "jensen_top": 0.1884138704721011,
+      "jensen_B": 11.964708085288622,
+      "jensen_total": 12.153121955760723,
+      "corrected_width": 8.896943432125015,
+      "residual_mask_bias": -0.3768277409442007,
+      "raw_rel_error": 3.440468148773276,
+      "corrected_rel_error": 0.9110017795221084
+    },
+    {
+      "estimator": "ips_full_cv_clip5",
+      "raw_width": 20.701953349481457,
+      "jensen_top": 0.2553622095695611,
+      "jensen_B": 11.932122481822791,
+      "jensen_total": 12.187484691392353,
+      "corrected_width": 9.025193077228225,
+      "residual_mask_bias": -0.5107244191391214,
+      "raw_rel_error": 3.446636082634232,
+      "corrected_rel_error": 0.9385489143201516
+    },
+    {
+      "estimator": "ips_score_pi",
+      "raw_width": 14.952171942694605,
+      "jensen_top": 0.11714931624348993,
+      "jensen_B": 5.257872738385008,
+      "jensen_total": 5.375022054628498,
+      "corrected_width": 9.811448520553087,
+      "residual_mask_bias": -0.23429863248698002,
+      "raw_rel_error": 2.2116228914119533,
+      "corrected_rel_error": 1.1074311335694516
+    },
+    {
+      "estimator": "observable_mask",
+      "raw_width": 4.385698974123416,
+      "jensen_top": 0.010855967163284092,
+      "jensen_B": 0.3696145124716559,
+      "jensen_total": 0.38047047963493996,
+      "corrected_width": 4.0269404288150445,
+      "residual_mask_bias": -0.02171193432656826,
+      "raw_rel_error": -0.05798226009442754,
+      "corrected_rel_error": -0.13504110887023796
+    }
+  ],
+  "note": "Jensen correction subtracts Var(p_hat)/p_hat^3 from 1/p_hat."
+}

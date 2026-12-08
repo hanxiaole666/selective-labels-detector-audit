@@ -1,0 +1,32 @@
+IPS clip-5% detail:
+{
+  "ips_clip5_raw_star_ci": [
+    3.723733195221469,
+    9.3773567268348
+  ],
+  "ips_clip5_debiased_star_ci": [
+    3.705315390543668,
+    9.317709688315048
+  ],
+  "ips_clip5_raw_feas_ci": [
+    14.135364725756444,
+    122.06460937616755
+  ],
+  "ips_clip5_debiased_feas_ci": [
+    10.04946258539629,
+    40.71166494404493
+  ],
+  "truth_star": 3.3919753086419755,
+  "truth_feas": 8.047619047619047,
+  "raw_cover_star": 0.0,
+  "debiased_cover_star": 0.0,
+  "raw_cover_feas": 0.0,
+  "debiased_cover_feas": 0.0
+}
+ keep_prob  n_B  raw_cover_star  debiased_cover_star  raw_ci_lo  raw_ci_hi  debiased_ci_lo  debiased_ci_hi
+      0.30   27             1.0                  1.0      3.125      9.096           2.692           7.703
+      0.45   39             0.0                  1.0      3.694      8.052           3.355           7.074
+      0.60   54             0.0                  0.0      4.026      8.000           3.841           7.276
+      0.75   73             0.0                  0.0      4.737      8.781           4.422           8.150
+      0.90   85             0.0                  0.0      4.991      8.986           4.721           8.383
+CHANGED CELLS: 1

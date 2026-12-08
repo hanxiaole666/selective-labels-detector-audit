@@ -1,0 +1,5 @@
+domain,flag_type,n,label_rate,logit_slope_per_sd,spearman,predicted_regime
+E2 approved,natural,9489,0.5001580777742649,-0.4295103002137458,-0.1539856944634329,location risk
+E2 observable,natural,9489,0.9440404679102118,-0.1187975214721188,-0.11216871380433349,location plausible
+UCI,simulated,6000,0.4865,-0.6511738517764403,-0.28293694650571094,location risk
+credit-g,simulated,400,0.5475,-0.28301091713775517,-0.08275520321178025,location risk

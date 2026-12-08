@@ -1,0 +1,7 @@
+{
+  "rule_score": "RS = 2*worst_dpd_6m + util_avg_6m",
+  "prediction": "beta gain positive when p_R > p_m and lambda >= lambda_star",
+  "falsifiable_check": "at 3-5% coverage p_R was expected 0.45-0.55",
+  "max_p_R": 0.258242,
+  "positive_beta_gain_fraction": 0.7083333333333334
+}

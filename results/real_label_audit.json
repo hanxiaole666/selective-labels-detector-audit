@@ -1,0 +1,18 @@
+{
+  "p_R_n_observed": 44,
+  "p_top_n_observed": 401,
+  "p_B_n_observed": 86,
+  "p_R_interval": [
+    0.035921611478836546,
+    0.21159519397917487
+  ],
+  "gap_interval": [
+    -0.061688715103708214,
+    0.19966161217184236
+  ],
+  "window": [
+    6.4259259259259265,
+    27.666666666666668
+  ],
+  "note": "Window uses p_top with many observed labels. Cor B/C rely on p_R with few observed labels."
+}

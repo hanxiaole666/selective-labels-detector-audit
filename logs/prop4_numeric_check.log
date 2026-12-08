@@ -1,0 +1,6 @@
+{
+  "first_order_bias_estimate": 0.3910293247669026,
+  "observed_ips_score_bias_ptop": -0.08612059970988717,
+  "ratio_abs": 4.540485390071082,
+  "note": "pi_full_cv is used as a proxy for pi_L; first-order term is E[(hat pi - pi) 1{Y=1}/pi]."
+}

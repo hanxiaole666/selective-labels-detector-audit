@@ -1,0 +1,4 @@
+volume_bound,p_B,lambda_feas_closed,lambda_feas_integer,lambda_first_volume_crossing,lambda_feas_interval
+0.2,0.13157894736842105,6.6000000000000005,7,7.0,"[7, 7]"
+0.3,0.11052631578947368,8.047619047619047,9,10.0,"[9, 10]"
+0.4,0.07368421052631578,12.571428571428573,13,10.0,"[10, 13]"

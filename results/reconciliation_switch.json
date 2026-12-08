@@ -1,0 +1,33 @@
+{
+  "ratio": 100,
+  "rows": [
+    {
+      "configuration": "v5 frozen top-B beta=0",
+      "reference": "frozen calibration top-B",
+      "cap_enforced": false,
+      "beta_selected": false,
+      "cost": 6.26820529033618
+    },
+    {
+      "configuration": "cap + calibration threshold",
+      "reference": "frozen calibration top-B",
+      "cap_enforced": true,
+      "beta_selected": false,
+      "cost": 6.709057856465381
+    },
+    {
+      "configuration": "nested beta + calibration threshold",
+      "reference": "frozen calibration top-B",
+      "cap_enforced": true,
+      "beta_selected": true,
+      "cost": 6.509516282010749
+    },
+    {
+      "configuration": "test-label abstain oracle",
+      "reference": "unconstrained cost oracle",
+      "cap_enforced": false,
+      "beta_selected": false,
+      "cost": 0.8903625250289808
+    }
+  ]
+}

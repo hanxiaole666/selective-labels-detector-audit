@@ -1,0 +1,47 @@
+{
+  "definition": "y=1 & rule-unflagged & anomaly distance <= benign 85th percentile",
+  "uses_evaluated_model_score": false,
+  "seeds": 20,
+  "results": [
+    {
+      "beta": 0.0,
+      "n_blind": 80.2,
+      "blind": 0.3152265648061102,
+      "blind_sd": 0.05748844616843509,
+      "nominal": 0.009317882984357824,
+      "overall": 0.4137692411677104
+    },
+    {
+      "beta": 0.05,
+      "n_blind": 80.2,
+      "blind": 0.2944382857312826,
+      "blind_sd": 0.05487057066469526,
+      "nominal": 0.006234802431610942,
+      "overall": 0.4548675840995983
+    },
+    {
+      "beta": 0.1,
+      "n_blind": 80.2,
+      "blind": 0.2537728154828826,
+      "blind_sd": 0.06945482798759442,
+      "nominal": 0.0020238095238095236,
+      "overall": 0.5076481901406809
+    },
+    {
+      "beta": 0.25,
+      "n_blind": 80.2,
+      "blind": 0.08753177834450121,
+      "blind_sd": 0.04197537331308103,
+      "nominal": 0.0,
+      "overall": 0.5768205070038721
+    },
+    {
+      "beta": 0.5,
+      "n_blind": 80.2,
+      "blind": 0.050402662268997124,
+      "blind_sd": 0.044009830902002674,
+      "nominal": 0.0,
+      "overall": 0.5701060691785649
+    }
+  ]
+}

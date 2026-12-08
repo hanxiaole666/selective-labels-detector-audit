@@ -1,0 +1,10 @@
+{
+  "definition": "argmax of mean predicted Delta TP over paired seed bootstrap",
+  "point": 0.07,
+  "ci95": [
+    0.005,
+    0.12
+  ],
+  "mode": 0.07,
+  "fraction_at_zero": 0.0
+}

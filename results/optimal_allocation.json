@@ -1,0 +1,36 @@
+{
+  "p_top": 0.2276879831342234,
+  "p_B": 0.1157894736842105,
+  "var_top": 0.175846165470493,
+  "var_B": 0.10238227146814403,
+  "optimal_n_B_over_n_top": 1.7175450685835492,
+  "actual_n_B_over_n_top": 0.13352073085031624,
+  "shortfall_factor": 12.863508592602054,
+  "n_top": 1423,
+  "n_B": 190,
+  "allocation_check": [
+    {
+      "budget": 500,
+      "proportional_rel_error": -0.5052890339768978,
+      "top_first_rel_error": 0.1357329338920632,
+      "boundary_first_rel_error": -0.0148662059991943
+    },
+    {
+      "budget": 1000,
+      "proportional_rel_error": 0.4466958374582559,
+      "top_first_rel_error": 0.0053999707807106,
+      "boundary_first_rel_error": 0.0041940960444879
+    },
+    {
+      "budget": 2000,
+      "proportional_rel_error": 0.3455673067027958,
+      "top_first_rel_error": 0.0,
+      "boundary_first_rel_error": 0.0
+    }
+  ],
+  "p_top_masked": 0.135,
+  "p_B_masked": 0.0454545454545454,
+  "optimal_ratio_masked": 2.691385714285717,
+  "kappa_masked_over_full": 1.5669956867596433,
+  "kappa_is_one_iff": "p_top_masked = p_top and p_B_masked = p_B, i.e. iff within-band label availability is ignorable"
+}

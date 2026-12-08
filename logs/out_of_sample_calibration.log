@@ -1,0 +1,36 @@
+{
+  "n_cells": 120,
+  "pearson_r": 0.15919138549183137,
+  "mae": 6.585812697040836,
+  "sign_agreement": 0.8083333333333333,
+  "calibration_slope": 0.12412940152466595,
+  "calibration_intercept": 3.878056399845785,
+  "ci95": {
+    "r": [
+      -0.022179724721798636,
+      0.3446932358119186
+    ],
+    "mae": [
+      5.5384204394271705,
+      7.746673605593398
+    ],
+    "sign": [
+      0.7333333333333333,
+      0.875
+    ],
+    "slope": [
+      -0.018272486156870084,
+      0.2708895873806348
+    ],
+    "intercept": [
+      2.609243489596744,
+      5.190873818575635
+    ]
+  },
+  "same_slot_sign_agreement": 0.8083333333333333
+}
+       version  sign_agreement  predicted_sign_positive_share  always_positive_baseline    lift
+         label          0.8083                         0.8750                    0.8083  0.0000
+    calibrated          0.1833                         0.0000                    0.8083 -0.6250
+calibrated_ips          0.2250                         0.1250                    0.8083 -0.5833
+ calibrated_dr          0.3167                         0.3833                    0.8083 -0.4917

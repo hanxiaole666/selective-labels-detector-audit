@@ -1,0 +1,2613 @@
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 4069
+[PASS] Prop7 10% budget = 1018
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-imprecise
+[PASS] E2 approved uncertifiable
+[PASS] E2 IPS uncertifiable
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.79
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1115637 bytes
+
+ALL TESTS PASSED
+=== rerun 2026-12-08 11:23:52 after bibliography verification (v29b) ===
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 4069
+[PASS] Prop7 10% budget = 1018
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-imprecise
+[PASS] E2 approved uncertifiable
+[PASS] E2 IPS uncertifiable
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.79
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1115637 bytes
+
+ALL TESTS PASSED
+=== rerun 2026-12-08 11:26:55 after rebuild of main_v29.pdf (post reference verification) ===
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 4069
+[PASS] Prop7 10% budget = 1018
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-imprecise
+[PASS] E2 approved uncertifiable
+[PASS] E2 IPS uncertifiable
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.79
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1119254 bytes
+[PASS] PDF is not older than sources -- pdf=1796700406.9075806 newest_source=1796700144.2077475
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== final rerun 2026-12-08 11:30:07 before release packaging ===
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 4069
+[PASS] Prop7 10% budget = 1018
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-imprecise
+[PASS] E2 approved uncertifiable
+[PASS] E2 IPS uncertifiable
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.79
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1119254 bytes
+[PASS] PDF is not older than sources -- pdf=1796700406.9075806 newest_source=1796700144.2077475
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== rerun 2026-12-08 11:54:14 after fourth-round revision (X1 design theorem) ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[FAIL] bias monotone in within-band CV
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[FAIL] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1133785 bytes
+[PASS] PDF is not older than sources -- pdf=1796702049.8482568 newest_source=1796701981.7727056
+[PASS] bibliography has 27 entries -- 27
+
+FAILURES: ['bias monotone in within-band CV', 'gate threshold stability']
+=== rerun 2026-12-08 11:56:40 after five-state supplement fix ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+Traceback (most recent call last):
+  File "D:\F-Risk\selective-labels-detector-audit_ipm\run_tests.py", line 144, in <module>
+    run()
+  File "D:\F-Risk\selective-labels-detector-audit_ipm\run_tests.py", line 98, in run
+    dl = wb[wb.arm.str.startswith("within_delta_")].sort_values("delta_within")
+            ^^^^^^
+  File "C:\Users\apple\anaconda3\Lib\site-packages\pandas\core\generic.py", line 5989, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'arm'
+=== rerun 2026-12-08 11:58:17 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1133785 bytes
+[PASS] PDF is not older than sources -- pdf=1796702049.8482568 newest_source=1796701981.7727056
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== rerun 12:02:54 final ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1164833 bytes
+[PASS] PDF is not older than sources -- pdf=1796702574.3875341 newest_source=1796702464.4520214
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== final 12:05:13 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1164879 bytes
+[PASS] PDF is not older than sources -- pdf=1796702707.8772204 newest_source=1796702701.9369645
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== final pass 12:07:45 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1164373 bytes
+[PASS] PDF is not older than sources -- pdf=1796702859.2366889 newest_source=1796702849.2805746
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== rerun 12:26:31 round five ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1177627 bytes
+[PASS] PDF is not older than sources -- pdf=1796703977.7008128 newest_source=1796703971.2852716
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== final 12:31:24 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved uncertifiable-by-design
+[PASS] E2 IPS uncertifiable-by-design
+[PASS] E2 approved flagged before coverage (ESS<100)
+[PASS] UCI diagnostic does not fire
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1177627 bytes
+[PASS] PDF is not older than sources -- pdf=1796703977.7008128 newest_source=1796703971.2852716
+[PASS] bibliography has 27 entries -- 27
+
+ALL TESTS PASSED
+=== round six 12:52:01 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision tier needs 150 labels
+[PASS] E2 decision reachable at 190
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[FAIL] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1198198 bytes
+[PASS] PDF is not older than sources -- pdf=1796705515.187108 newest_source=1796705490.354666
+[PASS] bibliography has 28 entries -- 28
+
+FAILURES: ['gate threshold stability']
+=== round six b 12:55:31 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision tier needs 150 labels
+[PASS] E2 decision reachable at 190
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1198198 bytes
+[PASS] PDF is not older than sources -- pdf=1796705515.187108 newest_source=1796705490.354666
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final round six 13:00:15 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision tier needs 150 labels
+[PASS] E2 decision reachable at 190
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1197929 bytes
+[PASS] PDF is not older than sources -- pdf=1796706000.3285062 newest_source=1796705994.1385946
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== round seven 13:13:13 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1206780 bytes
+[PASS] PDF is not older than sources -- pdf=1796706792.7378936 newest_source=1796706770.080495
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final round seven 13:17:36 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1206780 bytes
+[PASS] PDF is not older than sources -- pdf=1796706792.7378936 newest_source=1796706770.080495
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== round eight 13:28:21 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1215971 bytes
+[PASS] PDF is not older than sources -- pdf=1796707700.1908982 newest_source=1796707685.9525993
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final round eight 13:32:10 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1215971 bytes
+[PASS] PDF is not older than sources -- pdf=1796707700.1908982 newest_source=1796707685.9525993
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== round nine 15:34:02 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+Traceback (most recent call last):
+  File "D:\F-Risk\selective-labels-detector-audit_ipm\run_tests.py", line 245, in <module>
+    run()
+  File "D:\F-Risk\selective-labels-detector-audit_ipm\run_tests.py", line 205, in run
+    bool(np.isnan(cgn[cgn.eps == .10].w_star.iloc[0])))
+         ^^
+NameError: name 'np' is not defined. Did you mean: 'p'?
+=== round nine b 15:37:54 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1222972 bytes
+[PASS] PDF is not older than sources -- pdf=1796715233.6989 newest_source=1796715227.1181803
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final round nine 15:42:15 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1222972 bytes
+[PASS] PDF is not older than sources -- pdf=1796715233.6989 newest_source=1796715227.1181803
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== round ten 16:00:42 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1238895 bytes
+[PASS] PDF is not older than sources -- pdf=1796716811.1946466 newest_source=1796716792.061988
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== round ten b 16:04:41 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1238895 bytes
+[PASS] PDF is not older than sources -- pdf=1796716811.1946466 newest_source=1796716792.061988
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final round ten 16:09:01 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1238895 bytes
+[PASS] PDF is not older than sources -- pdf=1796716811.1946466 newest_source=1796716792.061988
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== round eleven 16:25:17 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1279088 bytes
+[PASS] PDF is not older than sources -- pdf=1796718303.0723338 newest_source=1796718288.6994274
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final round eleven 16:29:55 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1279088 bytes
+[PASS] PDF is not older than sources -- pdf=1796718303.0723338 newest_source=1796718288.6994274
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== round twelve 16:39:18 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1280471 bytes
+[PASS] PDF is not older than sources -- pdf=1796719140.338072 newest_source=1796719128.423756
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final round twelve 16:43:42 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1280471 bytes
+[PASS] PDF is not older than sources -- pdf=1796719140.338072 newest_source=1796719128.423756
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final 16:57:51 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1281041 bytes
+[PASS] PDF is not older than sources -- pdf=1796720130.9053354 newest_source=1796720124.2041495
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final 17:02:58 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1281041 bytes
+[PASS] PDF is not older than sources -- pdf=1796720130.9053354 newest_source=1796720124.2041495
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED
+=== final 23:13:37 ===
+[PASS] run experiments/unified_label_mask_audit.py
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] run experiments/within_band_variation.py
+[PASS] run experiments/random_band_purchase.py
+[PASS] run experiments/smoothness_borrow.py
+[PASS] run experiments/diagnostic_confusion.py
+[PASS] run experiments/certification_frontier.py
+[PASS] run experiments/bandwidth_sweep.py
+[PASS] run experiments/screen_operating.py
+[PASS] run experiments/allocation_arm.py
+[PASS] run experiments/declared_gap_tier.py
+[PASS] run experiments/population_feasibility.py
+[PASS] run experiments/cost_ratio_gap.py
+[PASS] run experiments/engineered_hiding.py
+[PASS] run experiments/budget_interval.py
+[PASS] verify_consistency 122 checks -- ALL 122 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 3907
+[PASS] Prop7 10% budget = 977
+[PASS] Prop6 existence budget computed (70) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] Prop6 location budget computed (1929) -- {'existence (Prop 6)': 70, 'location, decision-type (Prop 6)': 1929}
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-conditional-imprecise
+[PASS] E2 approved remedy-required
+[PASS] E2 IPS remedy-required
+[PASS] E2 approved flagged before coverage (ESS<175)
+[PASS] screen is informational for UCI
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.72
+[PASS] Prop8 masked ratio ~2.69
+[PASS] Prop8 mask factor kappa ~1.57 -- 1.5669956867596433
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] within-band score-only preserves coverage
+[PASS] within-band variation destroys coverage
+[PASS] within-band SD increases
+[PASS] tolerance constant c* in (0.03, 0.06) -- 0.043406999229225564
+[PASS] bias monotone in within-band delta -- [-0.18, 0.79, 1.81, 3.5, 8.42, 16.47, 30.87, 56.57, 93.05]
+[PASS] random purchase unbiased on real band
+[PASS] approval acquisition biased on real band
+[PASS] random purchase covers at budget
+[PASS] approval acquisition fails at budget
+[PASS] random purchase reaches certified-conditional
+[PASS] same budget both ways
+[PASS] smoothness floor reproduced at the band window -- 1.023779767175797
+[PASS] E2 wide window is outside the bias allowance -- -7.728451442189089
+[PASS] UCI 4% window is admissible and buys ~2x
+[PASS] diagnostic sensitivity 0.50
+[PASS] diagnostic specificity 0.92
+[PASS] shift criterion nearly inert -- 1
+[PASS] diagnostic covers 21 configurations
+[PASS] frontier E2 22.7pct
+[PASS] frontier UCI reaches 20pct
+[PASS] no domain reaches 5pct
+[PASS] E2 decision power 0.68
+[PASS] no domain reaches 10pct reporting
+[PASS] E2 80pct-power decision budget 254
+[PASS] E2 is 64 labels short of 80pct decision tier
+[PASS] UCI clears 80pct-power decision tier
+[PASS] declared gap is monotone in g_min
+[PASS] invalid-certificate rate 0.25
+[PASS] screen NPV 0.75 PPV 0.80
+[PASS] bandwidth shortfall 20.6x at 2pct
+[PASS] bandwidth shortfall falls to 7.6x at 6pct
+[PASS] widening drifts the estimand
+[PASS] invalid-certificate rate 0.25 at 100
+[PASS] invalid-certificate rate zero at 175
+[PASS] screen loss optimum at 175 for R>=5
+[PASS] Prop8 argmin 1.72 at every budget
+[PASS] E2 5pct tier is infeasible, not underfunded
+[PASS] E2 5pct needs 195350 test rows
+[PASS] E2 10pct needs 48850 test rows
+[PASS] UCI clears 20pct tier
+[PASS] cost ratio 3 needs 212 labels
+[PASS] cost ratio 1 is affordable
+[PASS] D4 decision needs 242 labels
+[PASS] E2 10pct needs a 13pct band
+[PASS] E2 5pct needs a 42.5pct band
+[PASS] widening to 13pct moves the estimand >20pct
+[PASS] credit-g cannot reach 10pct at any width
+[PASS] random hiding unbiased
+[PASS] outcome hiding biased by ~2/3
+[PASS] random hiding covers
+[PASS] outcome hiding collapses coverage
+[PASS] same label count both ways
+[PASS] 5pct budget interval is [2848, 5581]
+[PASS] 10pct budget interval is [712, 1396]
+[PASS] 10pct infeasible at both interval ends
+[PASS] 20pct straddles the band
+[PASS] 100-label pilot leaves a 2.5x planning range
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1281041 bytes
+[PASS] PDF is not older than sources -- pdf=1796720130.9053354 newest_source=1796720124.2041495
+[PASS] bibliography has 28 entries -- 28
+
+ALL TESTS PASSED

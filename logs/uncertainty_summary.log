@@ -1,0 +1,18 @@
+ ratio  priority_weight_loss  priority_weight_loss_lo  priority_weight_loss_hi
+     1                0.0001                  -0.0002                   0.0004
+     2               -0.0008                  -0.0012                  -0.0003
+     5                0.0025                   0.0011                   0.0040
+    10                0.0027                   0.0002                   0.0053
+    20                0.0020                  -0.0022                   0.0067
+    50                0.0083                  -0.0025                   0.0193
+   100                0.0163                  -0.0053                   0.0380
+{
+  "definition": "argmax of mean predicted Delta TP over paired seed bootstrap",
+  "point": 0.07,
+  "ci95": [
+    0.005,
+    0.12
+  ],
+  "mode": 0.07,
+  "fraction_at_zero": 0.0
+}

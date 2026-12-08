@@ -1,0 +1,10 @@
+{
+  "n": 120,
+  "sign_agreement": 0.8083333333333333,
+  "always_positive_baseline": 0.8083333333333333,
+  "lift_over_baseline": 0.0,
+  "pred_sd": 6.960435790139561,
+  "obs_sd": 5.42739625207436,
+  "pred_sign_positive_share": 0.875,
+  "obs_sign_positive_share": 0.8083333333333333
+}

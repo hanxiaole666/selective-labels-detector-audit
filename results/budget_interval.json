@@ -1,0 +1,104 @@
+{
+  "p_B": 0.1157894736842105,
+  "n_B": 190,
+  "ci": [
+    0.0777199864233657,
+    0.1690877163607632
+  ],
+  "note": "requirement decreases in p_B below 0.5, so the conservative budget uses the lower limit",
+  "targets": [
+    {
+      "target_eps": 0.2,
+      "p_B_point": 0.1157894736842105,
+      "p_B_lo": 0.0777199864233657,
+      "p_B_hi": 0.1690877163607632,
+      "n_at_point": 245,
+      "n_at_lower_p": 349,
+      "n_at_upper_p": 178,
+      "planning_range": 171,
+      "ratio_conservative_to_optimistic": 1.9606741573033708,
+      "infeasible_at_both_ends": false
+    },
+    {
+      "target_eps": 0.1,
+      "p_B_point": 0.1157894736842105,
+      "p_B_lo": 0.0777199864233657,
+      "p_B_hi": 0.1690877163607632,
+      "n_at_point": 977,
+      "n_at_lower_p": 1396,
+      "n_at_upper_p": 712,
+      "planning_range": 684,
+      "ratio_conservative_to_optimistic": 1.9606741573033708,
+      "infeasible_at_both_ends": true
+    },
+    {
+      "target_eps": 0.05,
+      "p_B_point": 0.1157894736842105,
+      "p_B_lo": 0.0777199864233657,
+      "p_B_hi": 0.1690877163607632,
+      "n_at_point": 3907,
+      "n_at_lower_p": 5581,
+      "n_at_upper_p": 2848,
+      "planning_range": 2733,
+      "ratio_conservative_to_optimistic": 1.959620786516854,
+      "infeasible_at_both_ends": true
+    }
+  ],
+  "pilot": [
+    {
+      "pilot_labels": 30,
+      "ci_lo": 0.043109657899068676,
+      "ci_hi": 0.2756982123272986,
+      "ci_width": 0.2325885544282299,
+      "n_at_lower_p_5pct": 9697,
+      "n_at_upper_p_5pct": 2004,
+      "budget_ratio_5pct": 4.838822355289421,
+      "n_at_lower_p_10pct": 2425,
+      "n_at_upper_p_10pct": 501
+    },
+    {
+      "pilot_labels": 50,
+      "ci_lo": 0.05344503945540226,
+      "ci_hi": 0.2329607762785479,
+      "ci_width": 0.17951573682314564,
+      "n_at_lower_p_5pct": 7907,
+      "n_at_upper_p_5pct": 2239,
+      "budget_ratio_5pct": 3.531487271103171,
+      "n_at_lower_p_10pct": 1977,
+      "n_at_upper_p_10pct": 560
+    },
+    {
+      "pilot_labels": 100,
+      "ci_lo": 0.06683963639522048,
+      "ci_hi": 0.1931668998758125,
+      "ci_width": 0.12632726348059203,
+      "n_at_lower_p_5pct": 6414,
+      "n_at_upper_p_5pct": 2567,
+      "budget_ratio_5pct": 2.4986365407089988,
+      "n_at_lower_p_10pct": 1604,
+      "n_at_upper_p_10pct": 642
+    },
+    {
+      "pilot_labels": 200,
+      "ci_lo": 0.07851147366974144,
+      "ci_hi": 0.1675491414043367,
+      "ci_width": 0.08903766773459525,
+      "n_at_lower_p_5pct": 5529,
+      "n_at_upper_p_5pct": 2868,
+      "budget_ratio_5pct": 1.9278242677824269,
+      "n_at_lower_p_10pct": 1383,
+      "n_at_upper_p_10pct": 717
+    },
+    {
+      "pilot_labels": 400,
+      "ci_lo": 0.08802325891220814,
+      "ci_hi": 0.15086540175912538,
+      "ci_width": 0.06284214284691725,
+      "n_at_lower_p_5pct": 4983,
+      "n_at_upper_p_5pct": 3123,
+      "budget_ratio_5pct": 1.5955811719500481,
+      "n_at_lower_p_10pct": 1246,
+      "n_at_upper_p_10pct": 781
+    }
+  ]
+}

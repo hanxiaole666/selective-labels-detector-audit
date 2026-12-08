@@ -1,0 +1,27 @@
+{
+  "selected_outcome_model": "logistic",
+  "mean_cv_auc": {
+    "logistic": 0.6507895096315826,
+    "hgb": 0.606948273156695
+  },
+  "sign_summary": [
+    {
+      "estimator": "dr_logistic",
+      "estimated_delta": 0.0014581352992222296,
+      "true_delta": 0.007008114659078933,
+      "sign_match": true
+    },
+    {
+      "estimator": "dr_selected",
+      "estimated_delta": 0.0014581352992222296,
+      "true_delta": 0.007008114659078933,
+      "sign_match": true
+    },
+    {
+      "estimator": "snips",
+      "estimated_delta": 0.0016689226514623977,
+      "true_delta": 0.007008114659078933,
+      "sign_match": true
+    }
+  ]
+}

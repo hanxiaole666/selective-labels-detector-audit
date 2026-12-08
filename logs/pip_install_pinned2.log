@@ -1,0 +1,140 @@
+Collecting setuptools
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting numpy==2.1.3
+  Using cached numpy-2.1.3-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting pandas==2.2.3
+  Using cached pandas-2.2.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting scipy==1.14.1
+  Using cached scipy-1.14.1-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting scikit-learn==1.5.2
+  Using cached scikit_learn-1.5.2-cp313-cp313-win_amd64.whl.metadata (13 kB)
+Collecting matplotlib==3.9.2
+  Using cached matplotlib-3.9.2-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==2.2.3)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pytz>=2020.1 (from pandas==2.2.3)
+  Using cached pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.2.3)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting joblib>=1.2.0 (from scikit-learn==1.5.2)
+  Using cached joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting threadpoolctl>=3.1.0 (from scikit-learn==1.5.2)
+  Using cached threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting contourpy>=1.0.1 (from matplotlib==3.9.2)
+  Using cached contourpy-1.4.0-cp313-cp313-win_amd64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib==3.9.2)
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib==3.9.2)
+  Using cached fonttools-4.69.1-cp313-cp313-win_amd64.whl.metadata (150 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib==3.9.2)
+  Using cached kiwisolver-1.5.1-cp313-cp313-win_amd64.whl.metadata (5.2 kB)
+Collecting packaging>=20.0 (from matplotlib==3.9.2)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=8 (from matplotlib==3.9.2)
+  Using cached pillow-13.0.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing>=2.3.1 (from matplotlib==3.9.2)
+  Using cached pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn==1.5.2)
+  Using cached cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Using cached numpy-2.1.3-cp313-cp313-win_amd64.whl (12.6 MB)
+Using cached pandas-2.2.3-cp313-cp313-win_amd64.whl (11.5 MB)
+Using cached scipy-1.14.1-cp313-cp313-win_amd64.whl (44.5 MB)
+Using cached scikit_learn-1.5.2-cp313-cp313-win_amd64.whl (11.0 MB)
+Using cached matplotlib-3.9.2-cp313-cp313-win_amd64.whl (7.8 MB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Using cached contourpy-1.4.0-cp313-cp313-win_amd64.whl (234 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Using cached fonttools-4.69.1-cp313-cp313-win_amd64.whl (3.0 MB)
+Using cached joblib-1.6.0-py3-none-any.whl (306 kB)
+Using cached cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Using cached kiwisolver-1.5.1-cp313-cp313-win_amd64.whl (70 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)
+Using cached pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Using cached threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: pytz, tzdata, threadpoolctl, setuptools, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, cloudpickle, scipy, python-dateutil, joblib, contourpy, scikit-learn, pandas, matplotlib
+  Attempting uninstall: pytz
+    Found existing installation: pytz 2026.6
+    Uninstalling pytz-2026.6:
+      Successfully uninstalled pytz-2026.6
+  Attempting uninstall: tzdata
+    Found existing installation: tzdata 2026.6
+    Uninstalling tzdata-2026.6:
+      Successfully uninstalled tzdata-2026.6
+  Attempting uninstall: threadpoolctl
+    Found existing installation: threadpoolctl 3.8.0
+    Uninstalling threadpoolctl-3.8.0:
+      Successfully uninstalled threadpoolctl-3.8.0
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 84.2.1
+    Uninstalling setuptools-84.2.1:
+      Successfully uninstalled setuptools-84.2.1
+  Attempting uninstall: pyparsing
+    Found existing installation: pyparsing 3.3.3
+    Uninstalling pyparsing-3.3.3:
+      Successfully uninstalled pyparsing-3.3.3
+  Attempting uninstall: pillow
+    Found existing installation: pillow 13.0.0
+    Uninstalling pillow-13.0.0:
+      Successfully uninstalled pillow-13.0.0
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.4
+    Uninstalling packaging-26.4:
+      Successfully uninstalled packaging-26.4
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.1.3
+    Uninstalling numpy-2.1.3:
+      Successfully uninstalled numpy-2.1.3
+  WARNING: The scripts f2py.exe and numpy-config.exe are installed in 'C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  Attempting uninstall: kiwisolver
+    Found existing installation: kiwisolver 1.5.1
+    Uninstalling kiwisolver-1.5.1:
+      Successfully uninstalled kiwisolver-1.5.1
+  Attempting uninstall: fonttools
+    Found existing installation: fonttools 4.69.1
+    Uninstalling fonttools-4.69.1:
+      Successfully uninstalled fonttools-4.69.1
+  WARNING: The scripts fonttools.exe, pyftmerge.exe, pyftsubset.exe and ttx.exe are installed in 'C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  Attempting uninstall: cycler
+    Found existing installation: cycler 0.12.1
+    Uninstalling cycler-0.12.1:
+      Successfully uninstalled cycler-0.12.1
+  Attempting uninstall: cloudpickle
+    Found existing installation: cloudpickle 3.1.3
+    Uninstalling cloudpickle-3.1.3:
+      Successfully uninstalled cloudpickle-3.1.3
+  Attempting uninstall: scipy
+    Found existing installation: scipy 1.14.1
+    Uninstalling scipy-1.14.1:
+      Successfully uninstalled scipy-1.14.1
+  Attempting uninstall: python-dateutil
+    Found existing installation: python-dateutil 4.0.0
+    Uninstalling python-dateutil-4.0.0:
+      Successfully uninstalled python-dateutil-4.0.0
+  Attempting uninstall: joblib
+    Found existing installation: joblib 1.6.0
+    Uninstalling joblib-1.6.0:
+      Successfully uninstalled joblib-1.6.0
+  Attempting uninstall: contourpy
+    Found existing installation: contourpy 1.4.0
+    Uninstalling contourpy-1.4.0:
+      Successfully uninstalled contourpy-1.4.0
+  Attempting uninstall: scikit-learn
+    Found existing installation: scikit-learn 1.5.2
+    Uninstalling scikit-learn-1.5.2:
+      Successfully uninstalled scikit-learn-1.5.2
+  Attempting uninstall: pandas
+    Found existing installation: pandas 2.2.3
+    Uninstalling pandas-2.2.3:
+      Successfully uninstalled pandas-2.2.3
+  Attempting uninstall: matplotlib
+    Found existing installation: matplotlib 3.9.2
+    Uninstalling matplotlib-3.9.2:
+      Successfully uninstalled matplotlib-3.9.2
+
+Successfully installed cloudpickle-3.1.3 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 joblib-1.6.0 kiwisolver-1.5.1 matplotlib-3.9.2 numpy-2.1.3 packaging-26.4 pandas-2.2.3 pillow-13.0.0 pyparsing-3.3.3 python-dateutil-4.0.0 pytz-2026.6 scikit-learn-1.5.2 scipy-1.14.1 setuptools-84.2.1 threadpoolctl-3.8.0 tzdata-2026.6

@@ -1,0 +1,6 @@
+      estimator  raw_cover_lambda_star  raw_cover_lambda_feas  raw_certificate_valid  debiased_cover_lambda_star  debiased_cover_lambda_feas  debiased_certificate_valid
+     full_label                    1.0                    1.0                    1.0                         1.0                         1.0                         1.0
+  approved_mask                    0.0                    0.0                    0.0                         0.0                         0.0                         0.0
+observable_mask                    1.0                    1.0                    1.0                         1.0                         1.0                         1.0
+      ips_score                    0.0                    0.0                    0.0                         0.0                         0.0                         0.0
+ ips_full_clip5                    0.0                    0.0                    0.0                         0.0                         0.0                         0.0

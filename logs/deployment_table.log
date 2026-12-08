@@ -1,0 +1,5 @@
+     detector    tp     fp  top_precision  lambda_star  blind_recall
+     D1 stale 334.0 1208.0         0.2166       3.6168        0.0000
+D2 rule-first 317.0 1087.0         0.2258       3.4290        0.0000
+ D3 refreshed 355.0 1179.0         0.2314       3.3211        0.0119
+    D4 fusion 328.0 1080.0         0.2330       3.2927        0.0024

@@ -1,0 +1,10 @@
+{
+  "tp": 4,
+  "fn": 4,
+  "fp": 1,
+  "tn": 12,
+  "npv": 0.75,
+  "ppv": 0.8,
+  "p_invalid_given_certificate": 0.25,
+  "certificates_issued": 16
+}

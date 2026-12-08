@@ -1,0 +1,37 @@
+{
+  "estimand": "Fraud rate among target-policy accepted cases",
+  "logging": "stochastic accept with known propensity; outcomes masked for logged declines",
+  "estimators": [
+    "IPS",
+    "DR"
+  ],
+  "results": [
+    {
+      "base": 0.15,
+      "observed": 0.4656971229845084,
+      "oracle": 0.0759703919200374,
+      "ips_bias": 0.00029738741865015033,
+      "ips_sd": 0.0035202852423871283,
+      "dr_bias": 5.6486272744333406e-05,
+      "dr_sd": 0.0035559897941758933
+    },
+    {
+      "base": 0.35,
+      "observed": 0.6642006533881337,
+      "oracle": 0.0759703919200374,
+      "ips_bias": -0.00018969040190783756,
+      "ips_sd": 0.0021372468287026583,
+      "dr_bias": -9.903501968306569e-05,
+      "dr_sd": 0.002144809987775539
+    },
+    {
+      "base": 0.55,
+      "observed": 0.8640162293181579,
+      "oracle": 0.0759703919200374,
+      "ips_bias": 7.666003925440104e-05,
+      "ips_sd": 0.0010796084682617388,
+      "dr_bias": 7.084104054508184e-05,
+      "dr_sd": 0.0011413511530271338
+    }
+  ]
+}

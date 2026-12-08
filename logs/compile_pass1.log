@@ -1,0 +1,149 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(e:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(e:/texlive/2026/texmf-dist/tex/latex/base/size12.clo))
+(e:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/setspace/setspace.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(e:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(e:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(e:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(e:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(e:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./main.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(e:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (e:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(e:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./main.out) (./main.out) [1{e:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/
+pdftex.map}] (e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.39 \newpage
+              [1]
+Underfull \hbox (badness 4353) in paragraph at lines 76--76
+[]|\OT1/cmr/m/n/12 Five in-stru-ments; C4 un-sup-
+[2]
+Underfull \hbox (badness 1584) in paragraph at lines 91--92
+ []\OT1/cmr/bx/n/12 Cost and met-ric cau-tions.[] \OT1/cmr/m/n/12 Elkan [[]] mo
+-ti-vates ex-plicit costs. Saito and
+[3] [4] [5]
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+[]|\OT1/cmr/m/n/12 Threshold loss,
+
+Underfull \hbox (badness 1728) in paragraph at lines 193--193
+[]|\OT1/cmr/m/n/12 Recomputed against a test-
+[6] [7 <./figures/fig12_waterfall.png> <./figures/fig14_beta_selection.png>]
+[8] [9 <./figures/fig13_phase_lambda5.png>] [10]
+Underfull \hbox (badness 6141) in paragraph at lines 328--328
+[]|\OT1/cmr/m/n/12 Exact quota or cap,
+
+Underfull \hbox (badness 1210) in paragraph at lines 328--328
+[]|\OT1/cmr/m/n/12 Allocation un-der blind
+
+Underfull \hbox (badness 2512) in paragraph at lines 328--328
+[]|\OT1/cmr/m/n/12 Nested cost iden-ti-fi-ca-
+
+Underfull \hbox (badness 3078) in paragraph at lines 328--328
+[]|\OT1/cmr/m/n/12 Closed de-com-po-si-tion; row-
+
+Underfull \hbox (badness 4634) in paragraph at lines 328--328
+[]|\OT1/cmr/m/n/12 IPS/DR with va-lid-ity
+
+Underfull \hbox (badness 10000) in paragraph at lines 328--328
+[]|\OT1/cmr/m/n/12 Budget-regime and
+
+Underfull \hbox (badness 2221) in paragraph at lines 328--328
+[]|\OT1/cmr/m/n/12 Precision-arbitrage and
+[11] [12] [13]
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+[]|\OT1/cmr/m/n/12 Instruction-tuned LLM,
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+[]|\OT1/cmr/m/n/12 Different units, la-bels and
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+[]|\OT1/cmr/m/n/12 Palma et
+
+Underfull \hbox (badness 1389) in paragraph at lines 392--392
+[]|\OT1/cmr/m/n/12 Agentic LLM in busi-ness
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+[]|\OT1/cmr/m/n/12 Zakariya et
+
+Underfull \hbox (badness 3375) in paragraph at lines 392--392
+[]|\OT1/cmr/m/n/12 Proprietary data; no shared
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+[]|\OT1/cmr/m/n/12 Counterfactual tex-tual
+[14] (./appendix_tables.tex) [15] [16]
+Underfull \hbox (badness 2600) in paragraph at lines 433--434
+[]\OT1/cmr/m/n/12 T. Chong-mankhong. From bu-reau to work-out. \OT1/cmr/m/it/12
+ Zen-odo\OT1/cmr/m/n/12 , DOI: 10.5281/zen-
+[17]
+Underfull \hbox (badness 10000) in paragraph at lines 463--464
+[]\OT1/cmr/m/n/12 OpenML. Credit-g dataset (Ger-man Credit), dataset ID 1067. U
+RL:
+[18] (./main.aux) )
+(see the transcript file for additional information)<e:/texlive/2026/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/texlive/2026/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx12.pfb><e:/texlive/2026/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmex10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmmi10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi
+12.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:
+/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><e:/texlive/2
+026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><e:/texlive/2026/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmr17.pfb><e:/texlive/2026/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmr8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmsy10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmsy8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti
+12.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb><e
+:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (19 pages, 434226 bytes).
+Transcript written on main.log.

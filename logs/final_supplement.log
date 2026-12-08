@@ -1,0 +1,44 @@
+=== S1 ===
+     estimator  empirical_se  cramer_rao_se_bound  se_ratio_to_bound  empirical_relative_se  relative_bound  bound_holds
+   sample_mean        2.2182                1.862             1.1913                 0.2756          0.2314         True
+hajek_known_pi        5.6049                1.862             3.0101                 0.6965          0.2314         True
+     ipw_clip5        4.9529                1.862             2.6599                 0.6154          0.2314         True
+=== S1B ===
+ n_B      estimator  empirical_se  cramer_rao_bound  ratio_to_bound  practical_multiplier
+ 190    sample_mean        2.2411            1.8620          1.2036                1.4485
+ 190 hajek_known_pi        4.7211            1.8620          2.5354                6.4284
+ 190      ipw_clip5        4.9212            1.8620          2.6429                6.9850
+ 500    sample_mean        1.2069            1.1478          1.0515                1.1056
+ 500 hajek_known_pi        2.2150            1.1478          1.9297                3.7237
+ 500      ipw_clip5        2.2198            1.1478          1.9338                3.7398
+2000    sample_mean        0.5838            0.5739          1.0171                1.0345
+2000 hajek_known_pi        0.9851            0.5739          1.7164                2.9459
+2000      ipw_clip5        1.0309            0.5739          1.7962                3.2263
+5000    sample_mean        0.3665            0.3630          1.0098                1.0197
+5000 hajek_known_pi        0.6339            0.3630          1.7464                3.0499
+5000      ipw_clip5        0.6446            0.3630          1.7757                3.1532
+=== S2 ===
+ gate  certified  uncertifiable  empty  unchanged_vs_095
+ 0.90          8              3      0             False
+ 0.95          8              3      0             False
+ 0.99          8              3      0             False
+=== S4 ===
+p_B_label    p_B  eps  n_required
+   CI low 0.0734 0.10        1470
+   CI low 0.0734 0.05        5879
+    point 0.1105 0.10        1018
+    point 0.1105 0.05        4069
+  CI high 0.1631 0.10         733
+  CI high 0.1631 0.05        2932
+=== S5 ===
+                          file  exists  has_lambda_feas  bytes
+         endpoint_coverage.csv    True             True   1580
+endpoint_coverage_debiased.csv    True             True   1760
+   information_lower_bound.csv    True             True    338
+        three_budget_table.csv    True             True    309
+           tri_state_audit.csv    True             True   2071
+      external_label_slope.csv    True            False    446
+=== S9 ===
+      flag flag_type    n  label_rate   slope  spearman  boot_ci_lo  boot_ci_hi  ci_excludes_zero
+  approved   natural 9489      0.5002 -0.4295   -0.1540     -0.4766     -0.3768              True
+observable   natural 9489      0.9440 -0.1188   -0.1122     -0.1517     -0.0757              True

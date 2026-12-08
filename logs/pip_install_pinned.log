@@ -1,0 +1,46 @@
+Collecting numpy==2.1.3
+  Downloading numpy-2.1.3-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting pandas==2.2.3
+  Downloading pandas-2.2.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting scipy==1.14.1
+  Downloading scipy-1.14.1-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting scikit-learn==1.5.2
+  Downloading scikit_learn-1.5.2-cp313-cp313-win_amd64.whl.metadata (13 kB)
+Collecting matplotlib==3.9.2
+  Downloading matplotlib-3.9.2-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Collecting pyarrow==17.0.0
+  Downloading pyarrow-17.0.0.tar.gz (1.1 MB)
+     ---------------------------------------- 1.1/1.1 MB 5.9 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [20 lines of output]
+      Traceback (most recent call last):
+        File "C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+          main()
+          ~~~~^^
+        File "C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+        File "C:\Users\Lenovo\AppData\Local\Temp\pip-build-env-r4ymsdq1\overlay\Lib\site-packages\setuptools\build_meta.py", line 333, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\Lenovo\AppData\Local\Temp\pip-build-env-r4ymsdq1\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+          ~~~~~~~~~~~~~~^^
+        File "C:\Users\Lenovo\AppData\Local\Temp\pip-build-env-r4ymsdq1\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ~~~~^^^^^^^^^^^^^^^^
+        File "<string>", line 34, in <module>
+      ModuleNotFoundError: No module named 'pkg_resources'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'pyarrow' when getting requirements to build wheel

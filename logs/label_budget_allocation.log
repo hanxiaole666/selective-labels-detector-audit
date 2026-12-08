@@ -1,0 +1,22 @@
+domain  budget       strategy  window_width  relative_error  n_top_labels  n_band_labels
+    E2     500   proportional         2.303          -0.505          1423            190
+    E2     500      top_first         5.288           0.136          1423            190
+    E2     500 boundary_first         4.586          -0.015          1423            190
+    E2    1000   proportional         6.735           0.447          1423            190
+    E2    1000      top_first         4.681           0.005          1423            190
+    E2    1000 boundary_first         4.675           0.004          1423            190
+    E2    2000   proportional         6.264           0.346          1423            190
+    E2    2000      top_first         4.656           0.000          1423            190
+    E2    2000 boundary_first         4.656           0.000          1423            190
+   UCI     500   proportional         5.441           0.374          1800            241
+   UCI     500      top_first         4.001           0.011          1800            241
+   UCI     500 boundary_first         3.976           0.004          1800            241
+   UCI    1000   proportional         6.569           0.659          1800            241
+   UCI    1000      top_first         3.945          -0.004          1800            241
+   UCI    1000 boundary_first         3.951          -0.002          1800            241
+   UCI    2000   proportional         5.633           0.423          1800            241
+   UCI    2000      top_first         3.957          -0.001          1800            241
+   UCI    2000 boundary_first         3.958          -0.000          1800            241
+domain  n_band  required_n_eff_for_10pct  required_rate
+    E2     190                   566.667          1.000
+   UCI     240                   566.667          0.944

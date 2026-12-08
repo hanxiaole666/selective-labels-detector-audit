@@ -1,0 +1,6 @@
+configuration,cost,delta_vs_previous,switch
+Test-label fixed-volume top-B,6.41840657603541,--,Table 3 volume reference
++ calibration estimation,6.4376962799030455,0.019289703867635843,"same top-B, threshold from calibration"
++ cap enforcement,6.472587206238803,0.0348909263357573,"same threshold, cap added"
++ cost-optimised threshold,6.485985878385499,0.0133986721466961,threshold basis changed
++ nested beta,6.502280535356729,0.01629465697122967,beta selected inside CV

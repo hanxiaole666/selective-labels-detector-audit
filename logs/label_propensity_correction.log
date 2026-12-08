@@ -1,0 +1,24 @@
+{
+  "label_availability_definition": "approved (operational label acquisition)",
+  "benchmark_observable_rate": 0.9440404679102118,
+  "min_pi_L_test": 0.02133523961718169,
+  "pi_L_at_top_budget": 0.3441027925166625,
+  "approval_rate_funded": 0.2816011235955056,
+  "approval_rate_rule_hit": 0.044989775051124746,
+  "note": "pi_L is P(approved | score), the operational label-availability propensity. `observable` is only a benchmark outcome field. Corrected values use SNIPS with 1/pi_L."
+}
+quantity   full  naive_observed  ips_label  bias_naive  bias_ips_label
+   p_top 0.2275          0.2283     0.1413      0.0008         -0.0862
+     p_B 0.1747          0.1647     0.1327     -0.0100         -0.0420
+contrast 0.0529          0.0637     0.0086      0.0108         -0.0443
+ bin  score_mean  label_rate    n
+   0       0.012       0.486  949
+   1       0.022       0.601  949
+   2       0.031       0.607  949
+   3       0.040       0.593  949
+   4       0.051       0.526  949
+   5       0.067       0.559 1807
+   6       0.071       0.433   90
+   7       0.081       0.471  949
+   8       0.107       0.360  949
+   9       0.189       0.252  949

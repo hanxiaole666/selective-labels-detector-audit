@@ -1,0 +1,5 @@
+                      configuration                 reference  cap_enforced  beta_selected     cost  delta_vs_previous
+             v5 frozen top-B beta=0  frozen calibration top-B         False          False 6.268205                NaN
+        cap + calibration threshold  frozen calibration top-B          True          False 6.709058           0.440853
+nested beta + calibration threshold  frozen calibration top-B          True           True 6.509516          -0.199542
+          test-label abstain oracle unconstrained cost oracle         False          False 0.890363          -5.619154

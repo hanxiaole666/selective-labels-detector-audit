@@ -1,0 +1,31 @@
+[PASS] run experiments/information_lower_bound.py
+[PASS] run experiments/endpoint_coverage_debiased.py
+[PASS] run experiments/tri_state_audit.py
+[PASS] run experiments/external_label_slope.py
+[PASS] run experiments/final_supplement.py
+[PASS] run experiments/debias_evidence.py
+[PASS] run experiments/optimal_allocation.py
+[PASS] verify_consistency 121 checks -- ALL 121 CHECKS PASSED
+
+[PASS] Prop7 5% budget = 4069
+[PASS] Prop7 10% budget = 1018
+[PASS] approved raw coverage zero
+[PASS] approved debiased coverage zero
+[PASS] full-label debiased coverage one
+[PASS] E2 full certified-imprecise
+[PASS] E2 approved uncertifiable
+[PASS] E2 IPS uncertifiable
+[PASS] UCI reversal removed
+[PASS] UCI approval slopes monotone
+[PASS] debiasing changes at least one coverage cell
+[PASS] Prop8 optimal ratio ~1.79
+[PASS] Prop8 actual ratio ~0.13
+[PASS] CR bound convergence
+[PASS] two natural E2 flag channels
+[PASS] simulated rows explicitly labelled
+[PASS] Monte Carlo CR bound holds
+[PASS] gate threshold stability
+[PASS] p_B sensitivity point 5%
+[PASS] final PDF compiled -- 1103759 bytes
+
+ALL TESTS PASSED

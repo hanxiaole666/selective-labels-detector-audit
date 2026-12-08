@@ -1,0 +1,11 @@
+{
+  "flip_interpolated": 0.1929,
+  "first_grid_after_crossing": 0.5208,
+  "q_values": [
+    75,
+    80,
+    85,
+    90
+  ],
+  "note": "0.52 was first grid where beta0.5 exceeded beta0, not the interpolated crossing; crossing ~0.193."
+}

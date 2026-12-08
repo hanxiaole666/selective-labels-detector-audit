@@ -1,0 +1,34 @@
+ step  seed_mean  test_delta_tp_sd  marginal_gain  pooled_row_mean  test_delta_tp_mean  test_delta_tp_se     lo    hi  row_lo  row_hi  stop
+    1       0.30             6.208          0.182             0.30                0.30             1.388 -2.421 3.021 -18.361  18.501  True
+    2       0.10             7.144          0.100             0.10                0.10             1.598 -3.031 3.231 -18.502  18.906  True
+    3      -1.05             4.696          0.083            -1.05               -1.05             1.050 -3.108 1.008 -23.251  20.752  True
+    4      -1.05             4.696          0.075            -1.05               -1.05             1.050 -3.108 1.008 -19.801  15.657  True
+    5      -1.05             4.696          0.047            -1.05               -1.05             1.050 -3.108 1.008 -15.650  13.705  True
+    6      -1.05             4.696         -0.013            -1.05               -1.05             1.050 -3.108 1.008 -14.752  11.352  True
+ step            rule  n
+    1     R1_dpd6_ge2  7
+    1     R2_dpd3_ge1  4
+    1 R4_delinq12_ge2  7
+    1     R5_inq6_ge3  2
+    2     R1_dpd6_ge2  7
+    2     R2_dpd3_ge1  1
+    2   R3_util_ge0p8  2
+    2 R4_delinq12_ge2  2
+    2     R5_inq6_ge3  6
+    2  R6_trend_gt0p1  2
+    3     R1_dpd6_ge2  6
+    3     R2_dpd3_ge1  4
+    3     R5_inq6_ge3  8
+    3  R6_trend_gt0p1  2
+    4     R2_dpd3_ge1  2
+    4   R3_util_ge0p8  7
+    4 R4_delinq12_ge2  4
+    4     R5_inq6_ge3  4
+    4  R6_trend_gt0p1  3
+    5     R2_dpd3_ge1  9
+    5   R3_util_ge0p8  5
+    5 R4_delinq12_ge2  3
+    5  R6_trend_gt0p1  3
+    6   R3_util_ge0p8  6
+    6 R4_delinq12_ge2  4
+    6  R6_trend_gt0p1 10

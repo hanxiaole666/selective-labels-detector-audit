@@ -1,0 +1,5 @@
+       domain flag_type    n  label_rate  logit_slope_per_sd  spearman   predicted_regime
+  E2 approved   natural 9489       0.500              -0.430    -0.154      location risk
+E2 observable   natural 9489       0.944              -0.119    -0.112 location plausible
+          UCI simulated 6000       0.486              -0.651    -0.283      location risk
+     credit-g simulated  400       0.548              -0.283    -0.083      location risk

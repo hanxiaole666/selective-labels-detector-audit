@@ -1,0 +1,43 @@
+{
+  "e2_diagnostics": [
+    {
+      "base": 0.15,
+      "clip_low": 0.0,
+      "clip_high": 0.0,
+      "e_min": 0.15,
+      "e_max": 0.5,
+      "ess": 3767.550457063707,
+      "n_eff": 3944.1,
+      "bias": 0.00022633533346909097,
+      "bias_sd": 0.003592317070256042
+    },
+    {
+      "base": 0.35,
+      "clip_low": 0.0,
+      "clip_high": 0.0,
+      "e_min": 0.35,
+      "e_max": 0.7,
+      "ess": 5490.01354985746,
+      "n_eff": 5568.4,
+      "bias": 0.00023161443962290557,
+      "bias_sd": 0.0018483564696417348
+    },
+    {
+      "base": 0.55,
+      "clip_low": 0.0,
+      "clip_high": 0.0,
+      "e_min": 0.55,
+      "e_max": 0.9,
+      "ess": 7126.037011699742,
+      "n_eff": 7177.15,
+      "bias": 0.0001505483678876089,
+      "bias_sd": 0.0011347462048368364
+    }
+  ],
+  "synthetic_check": {
+    "mean_bias": -0.0003974497771436422,
+    "bias_sd": 0.00617065031938993,
+    "bias_unit": "absolute fraud-rate difference"
+  },
+  "interpretation": "E2 bias persists because clipping and limited overlap reduce ESS; the synthetic check shows IPS is consistent when the propensity is correct and supported."
+}

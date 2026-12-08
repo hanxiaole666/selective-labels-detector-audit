@@ -1,0 +1,21 @@
+quantity          estimator  estimate  ci_lo  ci_hi  n_labeled       ESS
+   p_top         full_label    0.2277 0.2067 0.2502       1423 1423.0000
+   p_top      approved_mask    0.1350 0.1050 0.1720        400  400.0000
+   p_top    observable_mask    0.2285 0.2070 0.2516       1361 1361.0000
+   p_top       ips_score_pi    0.1416 0.1092 0.1760        400  365.6285
+   p_top  ips_full_cv_clip5    0.1503 0.0919 0.2124        400  147.3346
+   p_top ips_full_cv_clip10    0.1478 0.0981 0.2056        400  206.9227
+     p_B         full_label    0.1105 0.0734 0.1631        190  190.0000
+     p_B      approved_mask    0.0349 0.0119 0.0976         86   86.0000
+     p_B    observable_mask    0.1093 0.0719 0.1628        183  183.0000
+     p_B       ips_score_pi    0.0349 0.0000 0.0778         86   85.9988
+     p_B  ips_full_cv_clip5    0.0277 0.0000 0.0628         86   58.7798
+     p_B ips_full_cv_clip10    0.0276 0.0000 0.0631         86   58.9817
+quantity               p_B   p_top  contrast
+estimator                                   
+approved_mask       0.0349  0.1350    0.1001
+full_label          0.1105  0.2277    0.1172
+ips_full_cv_clip10  0.0276  0.1478    0.1202
+ips_full_cv_clip5   0.0277  0.1503    0.1226
+ips_score_pi        0.0349  0.1416    0.1066
+observable_mask     0.1093  0.2285    0.1192

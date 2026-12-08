@@ -1,0 +1,41 @@
+{
+  "mask_definition": {
+    "approved_mask": "operational label acquisition, n approximately 712 in top-15 percent",
+    "observable_mask": "benchmark outcome field, n approximately 1343 in top-15 percent",
+    "full_label": "counterfactual y_true for all test rows"
+  },
+  "pi_full_min": 0.0010459185830595991,
+  "pi_score_min": 0.021335239617181756,
+  "summary": {
+    "approved_mask": {
+      "p_B": 0.045454545454545456,
+      "p_top": 0.135,
+      "contrast": 0.08954545454545455
+    },
+    "full_label": {
+      "p_B": 0.11578947368421053,
+      "p_top": 0.22768798313422348,
+      "contrast": 0.11189850945001295
+    },
+    "ips_full_cv_clip10": {
+      "p_B": 0.036447056982148986,
+      "p_top": 0.14784545036958235,
+      "contrast": 0.11139839338743338
+    },
+    "ips_full_cv_clip5": {
+      "p_B": 0.03655566512282011,
+      "p_top": 0.15029485388688033,
+      "contrast": 0.11373918876406022
+    },
+    "ips_score_pi": {
+      "p_B": 0.045421623187789105,
+      "p_top": 0.14156738342433625,
+      "contrast": 0.09614576023654714
+    },
+    "observable_mask": {
+      "p_B": 0.11413043478260869,
+      "p_top": 0.22850844966936076,
+      "contrast": 0.11437801488675207
+    }
+  }
+}

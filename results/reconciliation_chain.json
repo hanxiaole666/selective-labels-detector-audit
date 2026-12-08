@@ -1,0 +1,37 @@
+{
+  "ratio": 100,
+  "one_at_a_time": true,
+  "source": "cost_nested_selection_summary.csv, 50 seeds",
+  "rows": [
+    {
+      "configuration": "Test-label fixed-volume top-B",
+      "cost": 6.41840657603541,
+      "delta_vs_previous": "--",
+      "switch": "Table 3 volume reference"
+    },
+    {
+      "configuration": "+ calibration estimation",
+      "cost": 6.4376962799030455,
+      "delta_vs_previous": 0.019289703867635843,
+      "switch": "same top-B, threshold from calibration"
+    },
+    {
+      "configuration": "+ cap enforcement",
+      "cost": 6.472587206238803,
+      "delta_vs_previous": 0.0348909263357573,
+      "switch": "same threshold, cap added"
+    },
+    {
+      "configuration": "+ cost-optimised threshold",
+      "cost": 6.485985878385499,
+      "delta_vs_previous": 0.0133986721466961,
+      "switch": "threshold basis changed"
+    },
+    {
+      "configuration": "+ nested beta",
+      "cost": 6.502280535356729,
+      "delta_vs_previous": 0.01629465697122967,
+      "switch": "beta selected inside CV"
+    }
+  ]
+}

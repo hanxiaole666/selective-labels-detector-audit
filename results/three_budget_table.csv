@@ -1,0 +1,7 @@
+budget,n_B,z,criterion
+existence (Prop 6),70,2.8,CI of d excludes 0
+"location, decision-type (Prop 6)",1929,2.8,endpoint CIs separated
+"existence (Prop 6, 95% one-sided)",33,1.96,CI of d excludes 0
+"location, decision-type (Prop 6, 95% one-sided)",756,1.96,endpoint CIs separated
+"location, precision-type 10% (Prop 7)",977,,relative SE of lambda_feas <= 10%
+"location, precision-type 5% (Prop 7)",3907,,relative SE of lambda_feas <= 5%

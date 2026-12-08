@@ -1,0 +1,41 @@
+{
+  "flip_by_percentile": {
+    "75": 1.3,
+    "80": 1.3,
+    "85": 1.3,
+    "90": 1.3
+  },
+  "definition": "smallest shift where mean nominal blind-type recall at beta=0.5 >= mean at beta=0",
+  "config": {
+    "config_id": "dgp_c_overlap_scan_preregistered_20261204",
+    "written_before_execution": true,
+    "written_at": "2026-12-04T13:35:00+08:00",
+    "seeds": 20,
+    "n_per_seed": 8000,
+    "budget": 0.15,
+    "rule": "x2 > 1.3",
+    "blind_x2_shift_grid": [
+      0.0,
+      0.5,
+      1.0,
+      1.3,
+      1.6,
+      2.0,
+      2.5
+    ],
+    "anomaly_percentile_grid": [
+      75,
+      80,
+      85,
+      90
+    ],
+    "betas": [
+      0.0,
+      0.5
+    ],
+    "primary_outcome": "nominal_blind_type_recall",
+    "secondary_outcome": "model_free_blind_recall",
+    "flip_definition": "smallest shift where mean nominal blind-type recall at beta=0.5 >= mean at beta=0",
+    "addendum": "Written before rerun on 2026-12-04 after the first run showed that the model-free set excludes rule hits by definition; the operational overlap question is about the nominal blind type."
+  }
+}

@@ -1,0 +1,4 @@
+ delta  specificity_no_scan  sensitivity_effect  N00_no_effect_no_scan  N01_no_effect_scan  N10_effect_no_scan  N11_effect_scan
+0.0005               0.0000                 1.0                      0                  21                   0               79
+0.0010               0.0385                 1.0                      1                  25                   0               74
+0.0020               0.1667                 0.0                      6                  30                  64                0

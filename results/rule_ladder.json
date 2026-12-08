@@ -1,0 +1,221 @@
+{
+  "n_steps": 6,
+  "selected_rules_by_step": [
+    {
+      "step": 1,
+      "rule": "R1_dpd6_ge2",
+      "n": 7
+    },
+    {
+      "step": 1,
+      "rule": "R2_dpd3_ge1",
+      "n": 4
+    },
+    {
+      "step": 1,
+      "rule": "R4_delinq12_ge2",
+      "n": 7
+    },
+    {
+      "step": 1,
+      "rule": "R5_inq6_ge3",
+      "n": 2
+    },
+    {
+      "step": 2,
+      "rule": "R1_dpd6_ge2",
+      "n": 7
+    },
+    {
+      "step": 2,
+      "rule": "R2_dpd3_ge1",
+      "n": 1
+    },
+    {
+      "step": 2,
+      "rule": "R3_util_ge0p8",
+      "n": 2
+    },
+    {
+      "step": 2,
+      "rule": "R4_delinq12_ge2",
+      "n": 2
+    },
+    {
+      "step": 2,
+      "rule": "R5_inq6_ge3",
+      "n": 6
+    },
+    {
+      "step": 2,
+      "rule": "R6_trend_gt0p1",
+      "n": 2
+    },
+    {
+      "step": 3,
+      "rule": "R1_dpd6_ge2",
+      "n": 6
+    },
+    {
+      "step": 3,
+      "rule": "R2_dpd3_ge1",
+      "n": 4
+    },
+    {
+      "step": 3,
+      "rule": "R5_inq6_ge3",
+      "n": 8
+    },
+    {
+      "step": 3,
+      "rule": "R6_trend_gt0p1",
+      "n": 2
+    },
+    {
+      "step": 4,
+      "rule": "R2_dpd3_ge1",
+      "n": 2
+    },
+    {
+      "step": 4,
+      "rule": "R3_util_ge0p8",
+      "n": 7
+    },
+    {
+      "step": 4,
+      "rule": "R4_delinq12_ge2",
+      "n": 4
+    },
+    {
+      "step": 4,
+      "rule": "R5_inq6_ge3",
+      "n": 4
+    },
+    {
+      "step": 4,
+      "rule": "R6_trend_gt0p1",
+      "n": 3
+    },
+    {
+      "step": 5,
+      "rule": "R2_dpd3_ge1",
+      "n": 9
+    },
+    {
+      "step": 5,
+      "rule": "R3_util_ge0p8",
+      "n": 5
+    },
+    {
+      "step": 5,
+      "rule": "R4_delinq12_ge2",
+      "n": 3
+    },
+    {
+      "step": 5,
+      "rule": "R6_trend_gt0p1",
+      "n": 3
+    },
+    {
+      "step": 6,
+      "rule": "R3_util_ge0p8",
+      "n": 6
+    },
+    {
+      "step": 6,
+      "rule": "R4_delinq12_ge2",
+      "n": 4
+    },
+    {
+      "step": 6,
+      "rule": "R6_trend_gt0p1",
+      "n": 10
+    }
+  ],
+  "summary": [
+    {
+      "step": 1,
+      "seed_mean": 0.3,
+      "test_delta_tp_sd": 6.207804934537099,
+      "marginal_gain": 0.18198186870622393,
+      "pooled_row_mean": 0.30000000000000293,
+      "test_delta_tp_mean": 0.3,
+      "test_delta_tp_se": 1.3881073824683583,
+      "lo": -2.4206904696379823,
+      "hi": 3.020690469637982,
+      "row_lo": -18.361250000000002,
+      "row_hi": 18.50125,
+      "stop": true
+    },
+    {
+      "step": 2,
+      "seed_mean": 0.1,
+      "test_delta_tp_sd": 7.144375778411847,
+      "marginal_gain": 0.10005727807332843,
+      "pooled_row_mean": 0.10000000000000053,
+      "test_delta_tp_mean": 0.1,
+      "test_delta_tp_se": 1.5975309897331864,
+      "lo": -3.0311607398770453,
+      "hi": 3.2311607398770454,
+      "row_lo": -18.502499999999998,
+      "row_hi": 18.906249999999996,
+      "stop": true
+    },
+    {
+      "step": 3,
+      "seed_mean": -1.05,
+      "test_delta_tp_sd": 4.695742752749559,
+      "marginal_gain": 0.08327500851577647,
+      "pooled_row_mean": -1.0499999999999998,
+      "test_delta_tp_mean": -1.05,
+      "test_delta_tp_se": 1.05,
+      "lo": -3.1079999999999997,
+      "hi": 1.0079999999999998,
+      "row_lo": -23.25125,
+      "row_hi": 20.752499999999998,
+      "stop": true
+    },
+    {
+      "step": 4,
+      "seed_mean": -1.05,
+      "test_delta_tp_sd": 4.695742752749559,
+      "marginal_gain": 0.07513936897837906,
+      "pooled_row_mean": -1.0499999999999963,
+      "test_delta_tp_mean": -1.05,
+      "test_delta_tp_se": 1.05,
+      "lo": -3.1079999999999997,
+      "hi": 1.0079999999999998,
+      "row_lo": -19.80125,
+      "row_hi": 15.657499999999994,
+      "stop": true
+    },
+    {
+      "step": 5,
+      "seed_mean": -1.05,
+      "test_delta_tp_sd": 4.695742752749559,
+      "marginal_gain": 0.04734393978271535,
+      "pooled_row_mean": -1.049999999999998,
+      "test_delta_tp_mean": -1.05,
+      "test_delta_tp_se": 1.05,
+      "lo": -3.1079999999999997,
+      "hi": 1.0079999999999998,
+      "row_lo": -15.649999999999999,
+      "row_hi": 13.704999999999995,
+      "stop": true
+    },
+    {
+      "step": 6,
+      "seed_mean": -1.05,
+      "test_delta_tp_sd": 4.695742752749559,
+      "marginal_gain": -0.012842646938018603,
+      "pooled_row_mean": -1.049999999999998,
+      "test_delta_tp_mean": -1.05,
+      "test_delta_tp_se": 1.05,
+      "lo": -3.1079999999999997,
+      "hi": 1.0079999999999998,
+      "row_lo": -14.752499999999996,
+      "row_hi": 11.352499999999997,
+      "stop": true
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(e:/texlive/2026/texmf-dist/tex/latex/elsarticle/elsarticle.cls
+Document Class: elsarticle 2026/01/09, 3.5: Elsevier Ltd
+(e:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(e:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(e:/texlive/2026/texmf-dist/tex/latex/base/size10.clo))
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(e:/texlive/2026/texmf-dist/tex/latex/natbib/natbib.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(e:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(e:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(e:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(e:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/algorithms/algorithm.sty
+(e:/texlive/2026/texmf-dist/tex/latex/float/float.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/algorithmicx/algpseudocode.sty
+(e:/texlive/2026/texmf-dist/tex/latex/algorithmicx/algorithmicx.sty
+Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
+)
+Document Style - pseudocode environments for use with the `algorithmicx' style
+)
+No file main_v29b.aux.
+(e:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (e:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(e:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{e:/texlive/2026/texm
+f-var/fonts/map/pdftex/updmap/pdftex.map}{e:/texlive/2026/texmf-dist/fonts/enc/
+dvips/cm-super/cm-super-t1.enc}]
+
+Package natbib Warning: Citation `lakkaraju2017' on page 2 undefined on input l
+ine 42.
+
+
+Package natbib Warning: Citation `feelders1996' on page 2 undefined on input li
+ne 42.
+
+
+Package natbib Warning: Citation `crook2006' on page 2 undefined on input line 
+42.
+
+
+Package natbib Warning: Citation `banasik2003' on page 2 undefined on input lin
+e 42.
+
+
+Package natbib Warning: Citation `anderson2023' on page 2 undefined on input li
+ne 42.
+
+
+Package natbib Warning: Citation `anderson2019' on page 2 undefined on input li
+ne 42.
+
+
+Package natbib Warning: Citation `kozodoi2025' on page 2 undefined on input lin
+e 42.
+
+
+Package natbib Warning: Citation `ribeiro2025' on page 2 undefined on input lin
+e 42.
+
+
+Package natbib Warning: Citation `bottou2013' on page 2 undefined on input line
+ 42.
+
+
+Package natbib Warning: Citation `swaminathan2015' on page 2 undefined on input
+ line 42.
+
+
+Package natbib Warning: Citation `dudik2011' on page 2 undefined on input line 
+42.
+
+
+Package natbib Warning: Citation `li2011' on page 2 undefined on input line 42.
+
+
+
+Package natbib Warning: Citation `madras2018' on page 2 undefined on input line
+ 42.
+
+
+Package natbib Warning: Citation `mozannar2020' on page 2 undefined on input li
+ne 42.
+
+
+Package natbib Warning: Citation `zhao2024' on page 2 undefined on input line 4
+2.
+
+
+Package natbib Warning: Citation `elkan2001' on page 2 undefined on input line 
+42.
+
+
+LaTeX Warning: Reference `sec:bandwidth-question' on page 2 undefined on input 
+line 44.
+
+
+LaTeX Warning: Reference `tab:protocol' on page 2 undefined on input line 44.
+
+[2]
+
+LaTeX Warning: Reference `tab:mapping' on page 3 undefined on input line 58.
+
+
+Package natbib Warning: Citation `lakkaraju2017' on page 3 undefined on input l
+ine 80.
+
+
+Package natbib Warning: Citation `banasik2003' on page 3 undefined on input lin
+e 80.
+
+
+Package natbib Warning: Citation `crook2006' on page 3 undefined on input line 
+80.
+
+
+Package natbib Warning: Citation `feelders1996' on page 3 undefined on input li
+ne 80.
+
+
+Package natbib Warning: Citation `anderson2023' on page 3 undefined on input li
+ne 80.
+
+
+Package natbib Warning: Citation `anderson2019' on page 3 undefined on input li
+ne 80.
+
+
+Package natbib Warning: Citation `kozodoi2025' on page 3 undefined on input lin
+e 80.
+
+
+Package natbib Warning: Citation `ribeiro2025' on page 3 undefined on input lin
+e 80.
+
+
+Package natbib Warning: Citation `bottou2013' on page 3 undefined on input line
+ 80.
+
+
+Package natbib Warning: Citation `swaminathan2015' on page 3 undefined on input
+ line 80.
+
+
+Package natbib Warning: Citation `dudik2011' on page 3 undefined on input line 
+80.
+
+
+Package natbib Warning: Citation `li2011' on page 3 undefined on input line 80.
+
+
+[3
+pdfTeX warning (ext4): destination with the same identifier (name{table.1}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.81 
+     ]
+
+Package natbib Warning: Citation `tang2025' on page 4 undefined on input line 8
+2.
+
+
+Package natbib Warning: Citation `aparicio2020' on page 4 undefined on input li
+ne 82.
+
+
+Package natbib Warning: Citation `madras2018' on page 4 undefined on input line
+ 82.
+
+
+Package natbib Warning: Citation `mozannar2020' on page 4 undefined on input li
+ne 82.
+
+
+Package natbib Warning: Citation `elkan2001' on page 4 undefined on input line 
+82.
+
+
+Package natbib Warning: Citation `saito2015' on page 4 undefined on input line 
+82.
+
+
+Package natbib Warning: Citation `feng2024calm' on page 4 undefined on input li
+ne 82.
+
+
+Package natbib Warning: Citation `yu2025gptlgbm' on page 4 undefined on input l
+ine 82.
+
+
+Package natbib Warning: Citation `palma2026' on page 4 undefined on input line 
+82.
+
+
+Package natbib Warning: Citation `tang2025' on page 4 undefined on input line 8
+6.
+
+
+Package natbib Warning: Citation `kozodoi2025' on page 4 undefined on input lin
+e 86.
+
+
+Package natbib Warning: Citation `crook2006' on page 4 undefined on input line 
+86.
+
+
+Package natbib Warning: Citation `anderson2023' on page 4 undefined on input li
+ne 86.
+
+
+LaTeX Warning: Reference `tab:positioning' on page 4 undefined on input line 88
+.
+
+
+Package natbib Warning: Citation `lakkaraju2017' on page 4 undefined on input l
+ine 103.
+
+
+Package natbib Warning: Citation `coston2020' on page 4 undefined on input line
+ 103.
+
+
+Package natbib Warning: Citation `feelders1996' on page 4 undefined on input li
+ne 103.
+
+
+Package natbib Warning: Citation `anderson2023' on page 4 undefined on input li
+ne 103.
+
+
+Package natbib Warning: Citation `kozodoi2025' on page 4 undefined on input lin
+e 103.
+
+
+Package natbib Warning: Citation `tang2025' on page 4 undefined on input line 1
+03.
+
+[4] [5
+pdfTeX warning (ext4): destination with the same identifier (name{table.2}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.129 
+      ]
+
+LaTeX Warning: Reference `tab:window' on page 6 undefined on input line 151.
+
+[6] [7
+pdfTeX warning (ext4): destination with the same identifier (name{table.3}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.174 
+      ]
+
+LaTeX Warning: Reference `tab:structure' on page 8 undefined on input line 183.
+
+
+
+LaTeX Warning: Reference `tab:budgets' on page 8 undefined on input line 183.
+
+[8]
+
+LaTeX Warning: Reference `tab:structure' on page 9 undefined on input line 189.
+
+
+[9
+pdfTeX warning (ext4): destination with the same identifier (name{table.4}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.210 \begin{equation}
+                      ]
+
+LaTeX Warning: Reference `tab:budgetalloc' on page 10 undefined on input line 2
+13.
+
+
+LaTeX Warning: Reference `tab:allocarm' on page 10 undefined on input line 221.
+
+
+
+LaTeX Warning: Reference `tab:budgetalloc' on page 10 undefined on input line 2
+21.
+
+[10]
+
+LaTeX Warning: Reference `fig:betabound' on page 11 undefined on input line 244
+.
+
+[11
+pdfTeX warning (ext4): destination with the same identifier (name{table.5}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.246 \section{Dataset and sample description}
+                                              ]
+
+Package natbib Warning: Citation `chongmankhong2026' on page 12 undefined on in
+put line 249.
+
+
+Package natbib Warning: Citation `uci2016' on page 12 undefined on input line 2
+55.
+
+
+Package natbib Warning: Citation `creditg' on page 12 undefined on input line 2
+55.
+
+
+LaTeX Warning: Reference `tab:slots' on page 12 undefined on input line 257.
+
+[12]
+
+LaTeX Warning: Reference `fig:region' on page 13 undefined on input line 279.
+
+
+LaTeX Warning: Reference `tab:feas' on page 13 undefined on input line 279.
+
+
+LaTeX Warning: Reference `fig:betabound' on page 13 undefined on input line 297
+.
+
+
+LaTeX Warning: Reference `tab:boundaryslots' on page 13 undefined on input line
+ 306.
+
+[13
+pdfTeX warning (ext4): destination with the same identifier (name{table.6}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.307 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.7}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.307 
+      ]
+
+LaTeX Warning: Reference `tab:nested' on page 14 undefined on input line 316.
+
+[14
+pdfTeX warning (ext4): destination with the same identifier (name{figure.1}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.337 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.337 
+       <./figures/fig19_beta_bound.png> <./figures/fig15_lambda_region.png>]
+
+LaTeX Warning: Reference `tab:reconcile' on page 15 undefined on input line 345
+.
+
+
+LaTeX Warning: Reference `tab:nested' on page 15 undefined on input line 345.
+
+
+LaTeX Warning: Reference `tab:nested' on page 15 undefined on input line 360.
+
+[15
+pdfTeX warning (ext4): destination with the same identifier (name{table.8}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.369 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.369 
+       <./figures/fig12_waterfall.png>]
+
+LaTeX Warning: Reference `fig:betaselection' on page 16 undefined on input line
+ 370.
+
+
+LaTeX Warning: Reference `fig:betaselection' on page 16 undefined on input line
+ 371.
+
+[16
+pdfTeX warning (ext4): destination with the same identifier (name{table.9}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.381 
+      ] [17
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.394 
+       <./figures/fig14_beta_selection.png>]
+
+LaTeX Warning: Reference `tab:unified' on page 18 undefined on input line 404.
+
+[18
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.405 
+       <./figures/fig16_calibration.png>]
+
+LaTeX Warning: Reference `tab:bandwidth' on page 19 undefined on input line 406
+.
+
+[19
+pdfTeX warning (ext4): destination with the same identifier (name{figure.6}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.429 \begin{equation}
+                       <./figures/fig20_pi_r_map.png>]
+
+LaTeX Warning: Reference `tab:population' on page 20 undefined on input line 43
+2.
+
+[20
+pdfTeX warning (ext4): destination with the same identifier (name{table.10}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.433 
+      ]
+
+LaTeX Warning: Reference `tab:widthstar' on page 21 undefined on input line 450
+.
+
+[21
+pdfTeX warning (ext4): destination with the same identifier (name{table.11}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.494 
+      ] [22
+pdfTeX warning (ext4): destination with the same identifier (name{table.12}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.494 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.13}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.494 
+      ]
+
+LaTeX Warning: Reference `tab:windowendpoints' on page 23 undefined on input li
+ne 495.
+
+
+LaTeX Warning: Reference `tab:coverage' on page 23 undefined on input line 516.
+
+
+[23
+pdfTeX warning (ext4): destination with the same identifier (name{table.14}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.517 
+      ] [24
+pdfTeX warning (ext4): destination with the same identifier (name{table.15}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.540 
+      ]
+
+LaTeX Warning: Reference `tab:biasmap' on page 25 undefined on input line 541.
+
+
+LaTeX Warning: Reference `tab:mech' on page 25 undefined on input line 559.
+
+
+LaTeX Warning: Reference `tab:slope' on page 25 undefined on input line 580.
+
+[25
+pdfTeX warning (ext4): destination with the same identifier (name{table.16}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.581 
+      ]
+
+LaTeX Warning: Reference `tab:boundaryslots' on page 26 undefined on input line
+ 599.
+
+[26
+pdfTeX warning (ext4): destination with the same identifier (name{table.17}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.600 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.18}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.600 
+      ]
+
+LaTeX Warning: Reference `tab:jensendec' on page 27 undefined on input line 618
+.
+
+
+LaTeX Warning: Reference `fig:sourcerate' on page 27 undefined on input line 64
+6.
+
+[27
+pdfTeX warning (ext4): destination with the same identifier (name{table.19}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.647 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.20}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.647 
+      ]
+
+LaTeX Warning: Reference `tab:budgetalloc' on page 28 undefined on input line 6
+55.
+
+[28
+pdfTeX warning (ext4): destination with the same identifier (name{figure.7}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.677 
+       <./figures/fig23_nb_scan.png>] [29
+pdfTeX warning (ext4): destination with the same identifier (name{figure.8}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.677 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.21}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.677 
+       <./figures/fig22_source_rate_curve.png>]
+
+LaTeX Warning: Reference `tab:budgetcalc' on page 30 undefined on input line 67
+8.
+
+[30
+pdfTeX warning (ext4): destination with the same identifier (name{table.22}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.709 
+      ]
+
+LaTeX Warning: Reference `fig:signalmap' on page 31 undefined on input line 712
+.
+
+[31
+pdfTeX warning (ext4): destination with the same identifier (name{figure.9}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.713 
+       <./figures/fig17_rule_ladder.png>]
+
+LaTeX Warning: Reference `sec:e1' on page 32 undefined on input line 721.
+
+[32
+pdfTeX warning (ext4): destination with the same identifier (name{figure.10}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.729 
+       <./figures/fig18_signal_lift.png>] [33]
+Underfull \hbox (badness 10000) in paragraph at lines 771--771
+[]|\T1/cmr/m/n/10 Counterfactual la-bels or
+
+Underfull \hbox (badness 10000) in paragraph at lines 771--771
+[]|\T1/cmr/m/n/10 Default ac-qui-si-
+
+Underfull \hbox (badness 3503) in paragraph at lines 771--771
+[]|\T1/cmr/m/n/10 Uniform ran-dom pur-chase
+
+Underfull \hbox (badness 7907) in paragraph at lines 771--771
+[]|\T1/cmr/m/n/10 Cost grid plus effective-
+
+LaTeX Warning: Reference `tab:protocol' on page 34 undefined on input line 776.
+
+
+
+LaTeX Warning: Reference `alg:audit' on page 34 undefined on input line 776.
+
+
+LaTeX Warning: Reference `tab:pilot' on page 34 undefined on input line 776.
+
+
+LaTeX Warning: Reference `tab:widthstar' on page 34 undefined on input line 786
+.
+
+
+LaTeX Warning: Reference `tab:retro' on page 34 undefined on input line 789.
+
+
+LaTeX Warning: Reference `tab:tiers' on page 34 undefined on input line 817.
+
+[34] [35
+pdfTeX warning (ext4): destination with the same identifier (name{table.23}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.820 \begin{equation}
+                      ] [36]
+
+LaTeX Warning: Reference `tab:gapgrid' on page 37 undefined on input line 824.
+
+
+LaTeX Warning: Reference `tab:gapgrid' on page 37 undefined on input line 838.
+
+
+LaTeX Warning: Reference `tab:gapgrid' on page 37 undefined on input line 838.
+
+
+LaTeX Warning: Reference `tab:costgap' on page 37 undefined on input line 864.
+
+[37
+pdfTeX warning (ext4): destination with the same identifier (name{table.24}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.865 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.25}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.865 
+      ] [38
+pdfTeX warning (ext4): destination with the same identifier (name{table.26}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.865 
+      ] [39
+pdfTeX warning (ext4): destination with the same identifier (name{table.27}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.886 
+      ]
+
+LaTeX Warning: Reference `tab:tristate' on page 40 undefined on input line 889.
+
+
+
+LaTeX Warning: Reference `tab:tristate' on page 40 undefined on input line 891.
+
+
+
+LaTeX Warning: Reference `tab:delta' on page 40 undefined on input line 891.
+
+[40]
+
+LaTeX Warning: Reference `tab:structure' on page 41 undefined on input line 942
+.
+
+[41] [42
+pdfTeX warning (ext4): destination with the same identifier (name{table.28}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.943 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.29}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.943 
+      ]
+
+LaTeX Warning: Reference `tab:frontier' on page 43 undefined on input line 963.
+
+
+[43
+pdfTeX warning (ext4): destination with the same identifier (name{table.30}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.964 
+      ]
+
+LaTeX Warning: Reference `tab:randompurchase' on page 44 undefined on input lin
+e 981.
+
+
+LaTeX Warning: Reference `tab:remedies' on page 44 undefined on input line 981.
+
+
+[44
+pdfTeX warning (ext4): destination with the same identifier (name{table.31}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.982 
+      ]
+
+LaTeX Warning: Reference `tab:retro' on page 45 undefined on input line 999.
+
+
+LaTeX Warning: Reference `tab:engineered' on page 45 undefined on input line 10
+14.
+
+
+LaTeX Warning: Reference `tab:diag' on page 45 undefined on input line 1019.
+
+[45
+pdfTeX warning (ext4): destination with the same identifier (name{table.32}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1020 
+       
+pdfTeX warning (ext4): destination with the same identifier (name{table.33}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1020 
+       ]
+
+LaTeX Warning: Reference `tab:bypass' on page 46 undefined on input line 1042.
+
+[46] [47
+pdfTeX warning (ext4): destination with the same identifier (name{table.34}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1065 
+       
+pdfTeX warning (ext4): destination with the same identifier (name{table.35}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1065 
+       ]
+
+LaTeX Warning: Reference `tab:engineered' on page 48 undefined on input line 10
+87.
+
+[48]
+
+LaTeX Warning: Reference `tab:randompurchase' on page 49 undefined on input lin
+e 1112.
+
+[49
+pdfTeX warning (ext4): destination with the same identifier (name{table.36}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1113 
+       ]
+
+LaTeX Warning: Reference `tab:retro' on page 50 undefined on input line 1117.
+
+[50
+pdfTeX warning (ext4): destination with the same identifier (name{table.37}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1118 
+       ] [51] [52] [53] [54] [55] (./appendix_tables.tex
+
+LaTeX Warning: Reference `tab:seedsum' on page 56 undefined on input line 3.
+
+) [56] [57
+pdfTeX warning (ext4): destination with the same identifier (name{table.38}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1182 \section*{References}
+                            
+pdfTeX warning (ext4): destination with the same identifier (name{table.39}) ha
+s been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1182 \section*{References}
+                            ] [58]
+Underfull \hbox (badness 3612) in paragraph at lines 1202--1203
+\T1/cmr/m/n/10 ARMS: au-to-mated rules man-age-ment sys-tem for fraud de-tec-ti
+on.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1206--1207
+[]\T1/cmr/m/n/10 T. Chong-mankhong. bureau-to-workout (Ver-sion v0.1.0). \T1/cm
+r/m/it/10 Zen-
+
+Underfull \hbox (badness 10000) in paragraph at lines 1206--1207
+\T1/cmr/m/it/10 odo com-puter soft-ware\T1/cmr/m/n/10 , 2026. DOI 10.5281/zen-o
+do.24102252.
+[59] [60]
+
+Package natbib Warning: There were undefined citations.
+
+[61] (./main_v29b.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main_v29b.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)<e:/texlive/2026/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmex10.pfb><e:/texlive/2026/texmf-dist/fonts/ty
+pe1/public/amsfonts/cmextra/cmex8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/p
+ublic/amsfonts/cm/cmmi10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmmi6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/c
+mmi7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><
+e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><e:/texlive
+/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><e:/texlive/2026/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><e:/texlive/2026/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmr8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmsy10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmsy6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy
+7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><e:/
+texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb><e:/texl
+ive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><e:/texlive/
+2026/texmf-dist/fonts/type1/public/cm-super/sfbx0800.pfb><e:/texlive/2026/texmf
+-dist/fonts/type1/public/cm-super/sfbx1000.pfb><e:/texlive/2026/texmf-dist/font
+s/type1/public/cm-super/sfcc1000.pfb><e:/texlive/2026/texmf-dist/fonts/type1/pu
+blic/cm-super/sfrm0800.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/cm-su
+per/sfrm0900.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm10
+00.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><e:
+/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb><e:/texlive/2
+026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb><e:/texlive/2026/texmf-
+dist/fonts/type1/public/cm-super/sftt0800.pfb><e:/texlive/2026/texmf-dist/fonts
+/type1/public/cm-super/sftt1000.pfb>
+Output written on main_v29b.pdf (61 pages, 1248999 bytes).
+Transcript written on main_v29b.log.

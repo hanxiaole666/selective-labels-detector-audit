@@ -1,0 +1,24 @@
+{
+  "ips_clip5_raw_star_ci": [
+    3.723733195221469,
+    9.3773567268348
+  ],
+  "ips_clip5_debiased_star_ci": [
+    3.705315390543668,
+    9.317709688315048
+  ],
+  "ips_clip5_raw_feas_ci": [
+    14.135364725756444,
+    122.06460937616755
+  ],
+  "ips_clip5_debiased_feas_ci": [
+    10.04946258539629,
+    40.71166494404493
+  ],
+  "truth_star": 3.3919753086419755,
+  "truth_feas": 7.636363636363637,
+  "raw_cover_star": 0.0,
+  "debiased_cover_star": 0.0,
+  "raw_cover_feas": 0.0,
+  "debiased_cover_feas": 0.0
+}

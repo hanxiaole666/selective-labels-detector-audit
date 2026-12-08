@@ -1,0 +1,160 @@
+{
+  "dataset": "bureau-to-workout E2 (publisher-declared synthetic)",
+  "n_test": 9489,
+  "n_positive": 938,
+  "n_negative": 8551,
+  "rule_hit_rate": 0.1030667088207398,
+  "rule_precision": 0.2147239263803681,
+  "base_prevalence": 0.09885130150700812,
+  "rule_fraud_share": 0.22388059701492538,
+  "rule2_hit_rate": 0.1030667088207398,
+  "budgets": [
+    0.05,
+    0.15,
+    0.25
+  ],
+  "betas": [
+    0.0,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "cost_ratios": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "saturation": {
+    "rule_hit_rate": 0.1030667088207398,
+    "budget": 0.15,
+    "rule_hits_exceed_budget": false,
+    "beta_saturation_cutoff_mean": 0.08282319331391495,
+    "beta_saturation_cutoff_min": 0.07688412380668484,
+    "beta_saturation_cutoff_max": 0.090589361890697,
+    "beta_0_25_equals_beta_0_5_mean_metrics": true,
+    "note": "At beta >= q_(1-B) of the fused non-hit score, all rule hits enter the declined set; further increases only reorder rule hits already inside the budget."
+  },
+  "cost_sweep": [
+    {
+      "cFN_cFP": 1,
+      "best_beta": 0.05,
+      "cost_at_0": 0.17728422383812836,
+      "cost_at_best": 0.1768468753293287
+    },
+    {
+      "cFN_cFP": 2,
+      "best_beta": 0.05,
+      "cost_at_0": 0.24081041205606488,
+      "cost_at_best": 0.24029929391927496
+    },
+    {
+      "cFN_cFP": 5,
+      "best_beta": 0.05,
+      "cost_at_0": 0.4313889767098746,
+      "cost_at_best": 0.4306565496891138
+    },
+    {
+      "cFN_cFP": 10,
+      "best_beta": 0.05,
+      "cost_at_0": 0.7490199177995575,
+      "cost_at_best": 0.7479186426388449
+    },
+    {
+      "cFN_cFP": 20,
+      "best_beta": 0.05,
+      "cost_at_0": 1.384281799978923,
+      "cost_at_best": 1.3824428285383077
+    },
+    {
+      "cFN_cFP": 50,
+      "best_beta": 0.05,
+      "cost_at_0": 3.29006744651702,
+      "cost_at_best": 3.286015386236695
+    },
+    {
+      "cFN_cFP": 100,
+      "best_beta": 0.05,
+      "cost_at_0": 6.466376857413847,
+      "cost_at_best": 6.458636315734009
+    }
+  ],
+  "dgp_sensitivity": {
+    "M1_main": [
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.0,
+        "recall_dual_blind": 0.8153064546558985
+      }
+    ],
+    "M2_negative_control": [
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.0,
+        "recall_dual_blind": NaN
+      }
+    ],
+    "M3_beta_sweep": [
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.0,
+        "recall_dual_blind": 0.8153064546558982
+      },
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.05,
+        "recall_dual_blind": 0.8816380503939989
+      },
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.1,
+        "recall_dual_blind": 0.9060205643233027
+      },
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.25,
+        "recall_dual_blind": 0.9023598194820931
+      },
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.5,
+        "recall_dual_blind": 0.8967806818988727
+      }
+    ],
+    "M3_dual_prevalence": [
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.0,
+        "recall_dual_blind": 0.828145131596149
+      }
+    ],
+    "M3_label_noise": [
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.0,
+        "recall_dual_blind": 0.8153676487334038
+      }
+    ],
+    "M3_threshold": [
+      {
+        "rule_threshold": 0.8,
+        "beta": 0.0,
+        "recall_dual_blind": 0.8177536636493901
+      },
+      {
+        "rule_threshold": 1.3,
+        "beta": 0.0,
+        "recall_dual_blind": 0.8153064546558982
+      },
+      {
+        "rule_threshold": 1.8,
+        "beta": 0.0,
+        "recall_dual_blind": 0.901428678006356
+      }
+    ]
+  }
+}

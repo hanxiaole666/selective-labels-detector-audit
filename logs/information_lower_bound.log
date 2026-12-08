@@ -1,0 +1,25 @@
+ relative_error_eps      p_B  lambda_feas  n_B_required_correct  n_B_required_reviewer_formula  n_B_observed  shortfall_factor_correct  se_lower_bound_at_observed_n
+               0.10 0.110526     8.047619                  1018                            805           190                  5.353621                      0.231379
+               0.05 0.110526     8.047619                  4069                           3220           190                 21.414483                      0.231379
+[
+  {
+    "budget": "existence (Prop 6, 95% one-sided)",
+    "n_B": 61,
+    "criterion": "CI of d excludes 0"
+  },
+  {
+    "budget": "location, decision-type (Prop 6, 80% power)",
+    "n_B": 1753,
+    "criterion": "endpoint CIs separated"
+  },
+  {
+    "budget": "location, precision-type 10% (Prop 7)",
+    "n_B": 1018,
+    "criterion": "relative SE of lambda_feas <= 10%"
+  },
+  {
+    "budget": "location, precision-type 5% (Prop 7)",
+    "n_B": 4069,
+    "criterion": "relative SE of lambda_feas <= 5%"
+  }
+]

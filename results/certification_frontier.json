@@ -1,0 +1,74 @@
+{
+  "definition": "eps_star = [n_B p_B (1-p_B)]^(-1/2) at bands of ranks 29-31%",
+  "levels": [
+    0.2,
+    0.1,
+    0.05
+  ],
+  "rows": [
+    {
+      "domain": "E2 boundary band",
+      "n_B": 190,
+      "p_B": 0.11578947368421053,
+      "eps_star_pct": 22.673095599614623,
+      "note": "full-label outcome field",
+      "n_for_20pct": 245,
+      "shortfall_20pct": 1.2894736842105263,
+      "n_for_10pct": 977,
+      "shortfall_10pct": 5.1421052631578945,
+      "n_for_5pct": 3907,
+      "shortfall_5pct": 20.563157894736843,
+      "reaches_20pct": false,
+      "reaches_10pct": false,
+      "reaches_5pct": false
+    },
+    {
+      "domain": "E2 boundary band, observable",
+      "n_B": 184,
+      "p_B": 0.11413043478260869,
+      "eps_star_pct": 23.184912539020065,
+      "note": "benchmark outcome flag",
+      "n_for_20pct": 248,
+      "shortfall_20pct": 1.3478260869565217,
+      "n_for_10pct": 990,
+      "shortfall_10pct": 5.380434782608695,
+      "n_for_5pct": 3957,
+      "shortfall_5pct": 21.505434782608695,
+      "reaches_20pct": false,
+      "reaches_10pct": false,
+      "reaches_5pct": false
+    },
+    {
+      "domain": "UCI boundary band",
+      "n_B": 241,
+      "p_B": 0.14937759336099585,
+      "eps_star_pct": 18.070923207812484,
+      "note": "simulated approval, full labels",
+      "n_for_20pct": 197,
+      "shortfall_20pct": 0.8174273858921162,
+      "n_for_10pct": 788,
+      "shortfall_10pct": 3.2697095435684647,
+      "n_for_5pct": 3149,
+      "shortfall_5pct": 13.066390041493776,
+      "reaches_20pct": true,
+      "reaches_10pct": false,
+      "reaches_5pct": false
+    },
+    {
+      "domain": "credit-g boundary band",
+      "n_B": 9,
+      "p_B": 0.4444444444444444,
+      "eps_star_pct": 67.08203932499369,
+      "note": "20 rows at 2% of the test split; band too small to certify",
+      "n_for_20pct": 102,
+      "shortfall_20pct": 11.333333333333334,
+      "n_for_10pct": 405,
+      "shortfall_10pct": 45.0,
+      "n_for_5pct": 1620,
+      "shortfall_5pct": 180.0,
+      "reaches_20pct": false,
+      "reaches_10pct": false,
+      "reaches_5pct": false
+    }
+  ]
+}

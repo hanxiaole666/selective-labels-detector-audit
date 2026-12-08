@@ -1,0 +1,81 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(e:/texlive/2026/texmf-dist/tex/latex/elsarticle/elsarticle.cls
+Document Class: elsarticle 2026/01/09, 3.5: Elsevier Ltd
+(e:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(e:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(e:/texlive/2026/texmf-dist/tex/latex/base/size10.clo))
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(./main_v29.spl) (e:/texlive/2026/texmf-dist/tex/latex/natbib/natbib.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(e:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(e:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(e:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(e:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/algorithms/algorithm.sty
+(e:/texlive/2026/texmf-dist/tex/latex/float/float.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/algorithmicx/algpseudocode.sty
+(e:/texlive/2026/texmf-dist/tex/latex/algorithmicx/algorithmicx.sty
+Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
+)
+Document Style - pseudocode environments for use with the `algorithmicx' style
+) (./main_v29.aux)
+(e:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (e:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(e:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./main_v29.out) (./main_v29.out
+! I can't write on file `main_v29.pdf'.
+(Press Enter to retry, or Control-Z to exit; default file extension is `.pdf')
+Please type another file name for output
+! Emergency stop.
+\Hy@OutlineName ...utline goto name{#2}count#3{#4}
+                                                  
+l.1 ...\000o\000d\000u\000c\000t\000i\000o\000n}{}
+                                                  % 1
+!  ==> Fatal error occurred, no output PDF file produced!
+Transcript written on main_v29.log.

@@ -1,0 +1,24 @@
+{
+  "dataset": "OpenML credit-g (German Credit), 1000 rows",
+  "url": "https://www.openml.org/d/1067",
+  "approval": "Bernoulli propensity from duration and credit amount",
+  "rule": "duration>0.5 and credit_amount>0.2 (standardised)",
+  "n_test": 300,
+  "n_pos_test": 90,
+  "p_top": 0.4444444444444444,
+  "lambda_star": 1.25,
+  "p_R": 0.4722222222222222,
+  "p_m": 0.3333333333333333,
+  "omega_all_fraud": 0.18888888888888888,
+  "omega_ci95": [
+    0.1080206104130314,
+    0.26975716736474636
+  ],
+  "auc": 0.7202645502645504
+}
+ ratio  selected_beta  cost_beta0  cost_nested  beta_gain  decline
+     1            0.0    0.316667     0.316667        0.0     0.15
+     2            0.0    0.550000     0.550000        0.0     0.15
+     5            0.0    1.250000     1.250000        0.0     0.15
+    10            0.0    2.416667     2.416667        0.0     0.15
+   100            0.0   23.416667    23.416667        0.0     0.15

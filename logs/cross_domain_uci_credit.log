@@ -1,0 +1,23 @@
+{
+  "dataset": "UCI credit-card clients, 30,000 rows, public GitHub mirror",
+  "url": "https://github.com/sreeraj-10/Credit-Card-Default-Prediction/blob/main/default%20of%20credit%20card%20clients.csv",
+  "approval": "Bernoulli propensity from delinquency and credit limit",
+  "rule": "PAY_0 >= 2",
+  "n_test": 6000,
+  "n_pos_test": 1322,
+  "p_top": 0.6177777777777778,
+  "lambda_star": 0.6187050359712232,
+  "p_R": 0.6973478939157566,
+  "p_m": 0.4,
+  "omega_all_default": 0.3381240544629349,
+  "omega_ci95": [
+    0.3126224986623034,
+    0.36362561026356643
+  ]
+}
+ ratio  selected_beta  cost_beta0  cost_nested  beta_gain             gain_ci95  decline
+     1           0.25    0.185000     0.183000      0.002   [-0.000667, 0.0045]     0.15
+     2           0.25    0.312667     0.309667      0.003   [-0.0015, 0.006675]     0.15
+     5           0.25    0.695667     0.689667      0.006   [-0.0035, 0.014508]     0.15
+    10           0.25    1.334000     1.323000      0.011  [-0.005021, 0.02755]     0.15
+   100           0.25   12.824000    12.723000      0.101 [-0.082367, 0.267504]     0.15

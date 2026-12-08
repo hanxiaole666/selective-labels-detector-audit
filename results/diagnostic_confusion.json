@@ -1,0 +1,141 @@
+{
+  "bias_limit_pct": 10.0,
+  "rule": "flag if ESS_ff < ess_min OR shift > shift_max",
+  "confusion": {
+    "ess_min": 100,
+    "shift_max": 0.5,
+    "tp": 4,
+    "fp": 1,
+    "fn": 4,
+    "tn": 12,
+    "sensitivity": 0.5,
+    "specificity": 0.9230769230769231
+  },
+  "threshold_sweep": [
+    {
+      "ess_min": 50,
+      "shift_max": 0.2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 7,
+      "tn": 12,
+      "sensitivity": 0.125,
+      "specificity": 0.9230769230769231
+    },
+    {
+      "ess_min": 50,
+      "shift_max": 0.5,
+      "tp": 1,
+      "fp": 0,
+      "fn": 7,
+      "tn": 13,
+      "sensitivity": 0.125,
+      "specificity": 1.0
+    },
+    {
+      "ess_min": 50,
+      "shift_max": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 7,
+      "tn": 13,
+      "sensitivity": 0.125,
+      "specificity": 1.0
+    },
+    {
+      "ess_min": 100,
+      "shift_max": 0.2,
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "tn": 12,
+      "sensitivity": 0.5,
+      "specificity": 0.9230769230769231
+    },
+    {
+      "ess_min": 100,
+      "shift_max": 0.5,
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "tn": 12,
+      "sensitivity": 0.5,
+      "specificity": 0.9230769230769231
+    },
+    {
+      "ess_min": 100,
+      "shift_max": 1.0,
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "tn": 12,
+      "sensitivity": 0.5,
+      "specificity": 0.9230769230769231
+    },
+    {
+      "ess_min": 150,
+      "shift_max": 0.2,
+      "tp": 6,
+      "fp": 3,
+      "fn": 2,
+      "tn": 10,
+      "sensitivity": 0.75,
+      "specificity": 0.7692307692307693
+    },
+    {
+      "ess_min": 150,
+      "shift_max": 0.5,
+      "tp": 6,
+      "fp": 3,
+      "fn": 2,
+      "tn": 10,
+      "sensitivity": 0.75,
+      "specificity": 0.7692307692307693
+    },
+    {
+      "ess_min": 150,
+      "shift_max": 1.0,
+      "tp": 6,
+      "fp": 3,
+      "fn": 2,
+      "tn": 10,
+      "sensitivity": 0.75,
+      "specificity": 0.7692307692307693
+    },
+    {
+      "ess_min": 200,
+      "shift_max": 0.2,
+      "tp": 8,
+      "fp": 12,
+      "fn": 0,
+      "tn": 1,
+      "sensitivity": 1.0,
+      "specificity": 0.07692307692307693
+    },
+    {
+      "ess_min": 200,
+      "shift_max": 0.5,
+      "tp": 8,
+      "fp": 12,
+      "fn": 0,
+      "tn": 1,
+      "sensitivity": 1.0,
+      "specificity": 0.07692307692307693
+    },
+    {
+      "ess_min": 200,
+      "shift_max": 1.0,
+      "tp": 8,
+      "fp": 12,
+      "fn": 0,
+      "tn": 1,
+      "sensitivity": 1.0,
+      "specificity": 0.07692307692307693
+    }
+  ],
+  "p_B_E2": 0.11578947368421053,
+  "p_B_UCI": 0.14937759336099585,
+  "n_configs": 21,
+  "shift_rule_alone_tp": 1,
+  "shift_rule_alone_fp": 0
+}

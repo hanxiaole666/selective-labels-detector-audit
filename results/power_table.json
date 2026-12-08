@@ -1,0 +1,55 @@
+{
+  "p1": 0.1399,
+  "p2": 0.0871,
+  "alpha": 0.05,
+  "power": 0.8,
+  "observed_e2_blind_n": 62,
+  "underpowered_for_delta_0.05_rho_0.5": true,
+  "table": [
+    {
+      "delta": 0.02,
+      "rho": 0.0,
+      "n_required": 3922
+    },
+    {
+      "delta": 0.02,
+      "rho": 0.5,
+      "n_required": 2002
+    },
+    {
+      "delta": 0.02,
+      "rho": 0.8,
+      "n_required": 851
+    },
+    {
+      "delta": 0.05,
+      "rho": 0.0,
+      "n_required": 628
+    },
+    {
+      "delta": 0.05,
+      "rho": 0.5,
+      "n_required": 321
+    },
+    {
+      "delta": 0.05,
+      "rho": 0.8,
+      "n_required": 137
+    },
+    {
+      "delta": 0.1,
+      "rho": 0.0,
+      "n_required": 157
+    },
+    {
+      "delta": 0.1,
+      "rho": 0.5,
+      "n_required": 81
+    },
+    {
+      "delta": 0.1,
+      "rho": 0.8,
+      "n_required": 35
+    }
+  ]
+}
